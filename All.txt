@@ -1,0 +1,4701 @@
+# ===============================
+# 🐍 PYTHON (CORE + ADVANCED)
+# ===============================
+
+# ---------------------------------------
+# 1️⃣ PYTHON BASICS
+# ---------------------------------------
+"""
+Definition:
+Fundamental concepts that form the base of Python programming.
+"""
+TOPICS = [
+    "Syntax and Indentation",
+    "Variables and Data Types (int, float, str, bool, complex)",
+    "Type Casting and Type Checking",
+    "Input and Output (input(), print())",
+    "Comments and Docstrings"
+]
+
+
+# ---------------------------------------
+# 2️⃣ OPERATORS & EXPRESSIONS
+# ---------------------------------------
+"""
+Definition:
+Symbols that perform operations on variables and values.
+"""
+TOPICS = [
+    "Arithmetic Operators (+, -, *, /, //, %, **)",
+    "Comparison Operators (==, !=, >, <, >=, <=)",
+    "Logical Operators (and, or, not)",
+    "Bitwise Operators (&, |, ^, ~, <<, >>)",
+    "Membership (in, not in) and Identity (is, is not)"
+]
+
+
+# ---------------------------------------
+# 3️⃣ CONTROL FLOW (CONDITIONS + LOOPS)
+# ---------------------------------------
+"""
+Definition:
+Used to control the execution flow of a program.
+"""
+TOPICS = [
+    "if, elif, else",
+    "for loop, while loop",
+    "break, continue, pass, else in loops",
+    "Nested Loops & Loop Control Statements"
+]
+
+
+# ---------------------------------------
+# 4️⃣ DATA STRUCTURES
+# ---------------------------------------
+"""
+Definition:
+Built-in containers for storing and managing data efficiently.
+"""
+TOPICS = [
+    "List – ordered, mutable sequences",
+    "Tuple – ordered, immutable sequences",
+    "Set – unordered, unique items",
+    "Dictionary – key:value pairs",
+    "String operations and slicing"
+]
+
+
+# ---------------------------------------
+# 5️⃣ FUNCTIONS
+# ---------------------------------------
+"""
+Definition:
+Reusable blocks of code to perform specific tasks.
+"""
+TOPICS = [
+    "def, return, parameters, arguments",
+    "Default, Keyword & Variable-length arguments (*args, **kwargs)",
+    "Scope and Lifetime of Variables (Local vs Global)",
+    "Lambda / Anonymous functions",
+    "map(), filter(), reduce()"
+]
+
+
+# ---------------------------------------
+# 6️⃣ MODULES & PACKAGES
+# ---------------------------------------
+"""
+Definition:
+Organize and reuse code using separate files or directories.
+"""
+TOPICS = [
+    "import, from-import, as alias",
+    "__name__ == '__main__'",
+    "Creating and Using Packages (__init__.py)",
+    "Built-in Modules: math, os, sys, datetime, random"
+]
+
+
+# ---------------------------------------
+# 7️⃣ FILE HANDLING
+# ---------------------------------------
+"""
+Definition:
+Working with external files for reading and writing data.
+"""
+TOPICS = [
+    "open(), read(), readline(), write(), close()",
+    "File modes ('r', 'w', 'a', 'rb', 'wb')",
+    "Context Manager (with open() as f)",
+    "Handling CSV, JSON files"
+]
+
+
+# ---------------------------------------
+# 8️⃣ EXCEPTION HANDLING
+# ---------------------------------------
+"""
+Definition:
+Managing runtime errors without stopping program execution.
+"""
+TOPICS = [
+    "try, except, else, finally",
+    "Raising Exceptions (raise)",
+    "Custom Exception Classes"
+]
+
+
+# ---------------------------------------
+# 9️⃣ OBJECT ORIENTED PROGRAMMING (OOP)
+# ---------------------------------------
+"""
+Definition:
+A paradigm that uses objects & classes for modular, reusable code.
+"""
+TOPICS = [
+    "Class and Object Creation",
+    "Constructor (__init__)",
+    "Instance vs Class Variables",
+    "Inheritance, Polymorphism, Encapsulation, Abstraction",
+    "Method Overriding & super()",
+    "Magic Methods (__str__, __repr__, __add__, etc.)"
+]
+
+
+# ---------------------------------------
+# 🔟 ADVANCED CONCEPTS
+# ---------------------------------------
+"""
+Definition:
+Powerful features that enhance performance, scalability, and design.
+"""
+TOPICS = [
+    "Iterators and Generators (yield, next, __iter__)",
+    "Decorators (@decorator_name)",
+    "Context Managers (__enter__, __exit__)",
+    "Comprehensions (list, set, dict)",
+    "Enumerate, Zip, Any, All, Sort with key",
+    "Recursion"
+]
+
+
+# ---------------------------------------
+# 1️⃣1️⃣ REGULAR EXPRESSIONS (re)
+# ---------------------------------------
+"""
+Definition:
+Used for pattern matching and text extraction.
+"""
+TOPICS = [
+    "re.match(), re.search(), re.findall(), re.sub()",
+    "Special sequences and character classes",
+    "Grouping and boundaries"
+]
+
+
+# ---------------------------------------
+# 1️⃣2️⃣ ADVANCED DATA HANDLING
+# ---------------------------------------
+"""
+Definition:
+Working with structured data and external formats.
+"""
+TOPICS = [
+    "CSV, JSON, XML Parsing",
+    "Pickle (Serialization / Deserialization)",
+    "Datetime operations",
+    "OS and SYS module for environment handling"
+]
+
+
+# ---------------------------------------
+# 1️⃣3️⃣ ADVANCED OOP + DESIGN
+# ---------------------------------------
+"""
+Definition:
+Modern software design patterns & memory management.
+"""
+TOPICS = [
+    "Abstract Base Classes (abc module)",
+    "Static and Class Methods",
+    "Property Decorator (@property)",
+    "Multiple Inheritance and MRO (Method Resolution Order)"
+]
+
+
+# ---------------------------------------
+# 1️⃣4️⃣ MULTITHREADING & MULTIPROCESSING
+# ---------------------------------------
+"""
+Definition:
+Executing multiple tasks concurrently or in parallel.
+"""
+TOPICS = [
+    "threading module, Thread class",
+    "Locks, Semaphores",
+    "multiprocessing module, Process class",
+    "Queues and Shared Memory"
+]
+
+
+# ---------------------------------------
+# 1️⃣5️⃣ ADVANCED PYTHON LIBRARIES
+# ---------------------------------------
+"""
+Definition:
+Common industry-grade libraries for various domains.
+"""
+TOPICS = [
+    "NumPy (Numerical computing)",
+    "Pandas (Data manipulation)",
+    "Matplotlib / Seaborn (Visualization)",
+    "Requests (HTTP)",
+    "SQLAlchemy (Database ORM)",
+    "FastAPI / Flask (Web Development)",
+    "OpenCV, Pillow (Computer Vision)",
+    "Scikit-learn, TensorFlow, PyTorch (Machine Learning)"
+]
+
+
+# ---------------------------------------
+# 1️⃣6️⃣ MEMORY & PERFORMANCE
+# ---------------------------------------
+"""
+Definition:
+Optimizing code for speed and efficiency.
+"""
+TOPICS = [
+    "Garbage Collection and Reference Counting",
+    "Shallow vs Deep Copy",
+    "Profiling using timeit, cProfile",
+    "AsyncIO (Asynchronous Programming)"
+]
+
+
+# ---------------------------------------
+# 1️⃣7️⃣ VIRTUAL ENVIRONMENTS & DEPLOYMENT
+# ---------------------------------------
+"""
+Definition:
+Isolated environments for clean dependency management.
+"""
+TOPICS = [
+    "venv, pipenv, poetry",
+    "requirements.txt",
+    "Packaging using setup.py / pyproject.toml",
+    "PyInstaller / Docker basics"
+]
+
+
+# ---------------------------------------
+# 1️⃣8️⃣ TESTING & AUTOMATION
+# ---------------------------------------
+"""
+Definition:
+Ensuring correctness of code and automating tasks.
+"""
+TOPICS = [
+    "Unit Testing (unittest, pytest)",
+    "Mocking and Fixtures",
+    "CI/CD Integration (GitHub Actions, Jenkins)",
+    "Selenium, Playwright for automation"
+]
+
+
+# ---------------------------------------
+# 1️⃣9️⃣ TYPE HINTS & STATIC TYPING
+# ---------------------------------------
+"""
+Definition:
+Optional static typing to improve reliability and tooling.
+"""
+TOPICS = [
+    "typing module (List, Dict, Union, Optional, TypedDict)",
+    "PEP 484, PEP 563, PEP 585 basics",
+    "mypy, pyright checks",
+    "Protocols, TypeVars, Generics"
+]
+
+
+# ---------------------------------------
+# 2️⃣0️⃣ DATA CLASSES & IMMUTABILITY
+# ---------------------------------------
+"""
+Definition:
+Boilerplate-free classes for data containers.
+"""
+TOPICS = [
+    "dataclasses.dataclass",
+    "frozen dataclasses (immutability)",
+    "field(default_factory=...)",
+    "Comparison & ordering"
+]
+
+
+# ---------------------------------------
+# 2️⃣1️⃣ ITERTOOLS & FUNCTOOLS
+# ---------------------------------------
+"""
+Definition:
+Functional and iterator utilities for efficient pipelines.
+"""
+TOPICS = [
+    "itertools (chain, product, groupby, accumulate)",
+    "functools (lru_cache, partial, reduce, singledispatch)",
+    "operator module (itemgetter, attrgetter)"
+]
+
+
+# ---------------------------------------
+# 2️⃣2️⃣ PATHLIB & FILESYSTEM
+# ---------------------------------------
+"""
+Definition:
+Object-oriented filesystem paths and operations.
+"""
+TOPICS = [
+    "Path read/write, globbing",
+    "PurePath vs Path",
+    "Temporary files (tempfile), shutil utilities"
+]
+
+
+# ---------------------------------------
+# 2️⃣3️⃣ STRING FORMATTING & INTERNATIONALIZATION
+# ---------------------------------------
+"""
+Definition:
+Modern formatting and i18n-ready text handling.
+"""
+TOPICS = [
+    "f-strings, format(), Template",
+    "Unicode & encoding (utf-8)",
+    "gettext basics for i18n/l10n"
+]
+
+
+# ---------------------------------------
+# 2️⃣4️⃣ PATTERN MATCHING (match/case)
+# ---------------------------------------
+"""
+Definition:
+Structural pattern matching (PEP 634+) for expressive branching.
+"""
+TOPICS = [
+    "match/case basics",
+    "Guards and destructuring",
+    "Matching mappings, sequences, dataclasses"
+]
+
+
+# ---------------------------------------
+# 2️⃣5️⃣ ASYNCIO DEEP DIVE
+# ---------------------------------------
+"""
+Definition:
+Single-threaded concurrency for I/O-bound tasks.
+"""
+TOPICS = [
+    "async/await, Task, Future",
+    "Event loop, gather, shield",
+    "aiohttp, async database drivers"
+]
+
+
+# ---------------------------------------
+# 2️⃣6️⃣ NETWORKING & SOCKETS
+# ---------------------------------------
+"""
+Definition:
+Low-level networking and protocols.
+"""
+TOPICS = [
+    "socket TCP/UDP basics",
+    "selectors and non-blocking I/O",
+    "SSL/TLS with ssl module"
+]
+
+
+# ---------------------------------------
+# 2️⃣7️⃣ WEBSOCKETS & REAL-TIME APPS
+# ---------------------------------------
+"""
+Definition:
+Full-duplex communication for live systems.
+"""
+TOPICS = [
+    "websockets / FastAPI WebSocket",
+    "Pub/Sub patterns",
+    "Backpressure & reconnection strategies"
+]
+
+
+# ---------------------------------------
+# 2️⃣8️⃣ SECURITY & CRYPTO BASICS
+# ---------------------------------------
+"""
+Definition:
+Safe coding patterns and cryptographic primitives.
+"""
+TOPICS = [
+    "hashlib, hmac, secrets",
+    "JWT basics (PyJWT)",
+    "Key management, dotenv for secrets"
+]
+
+
+# ---------------------------------------
+# 2️⃣9️⃣ CONFIG & LOGGING ARCHITECTURE
+# ---------------------------------------
+"""
+Definition:
+Reliable configuration and observability foundations.
+"""
+TOPICS = [
+    "Config via .env, YAML, argparse, pydantic-settings",
+    "logging configDict, RotatingFileHandler",
+    "Structured logs (JSON) & correlation IDs"
+]
+
+
+# ---------------------------------------
+# 3️⃣0️⃣ CLI APPS (argparse / click / typer)
+# ---------------------------------------
+"""
+Definition:
+Command-line interfaces with ergonomic flags and help.
+"""
+TOPICS = [
+    "argparse subparsers",
+    "click decorators",
+    "typer type-safe CLIs"
+]
+
+
+# ---------------------------------------
+# 3️⃣1️⃣ DATABASES: SQL & ORM
+# ---------------------------------------
+"""
+Definition:
+Relational modeling and Pythonic data access.
+"""
+TOPICS = [
+    "SQL basics (joins, transactions)",
+    "SQLAlchemy Core & ORM",
+    "Alembic migrations"
+]
+
+
+# ---------------------------------------
+# 3️⃣2️⃣ NOSQL & CACHING
+# ---------------------------------------
+"""
+Definition:
+Document stores and in-memory acceleration.
+"""
+TOPICS = [
+    "MongoDB (pymongo), Redis (redis-py)",
+    "TTL, LRU caching patterns",
+    "Indexing & schema design trade-offs"
+]
+
+
+# ---------------------------------------
+# 3️⃣3️⃣ MESSAGE QUEUES & EVENTING
+# ---------------------------------------
+"""
+Definition:
+Decoupled services and async workflows.
+"""
+TOPICS = [
+    "RabbitMQ (pika), Kafka (confluent-kafka)",
+    "At-least-once vs exactly-once",
+    "Dead-letter queues, retries, idempotency"
+]
+
+
+# ---------------------------------------
+# 3️⃣4️⃣ DISTRIBUTED & PARALLEL COMPUTING
+# ---------------------------------------
+"""
+Definition:
+Scale-out data processing and task orchestration.
+"""
+TOPICS = [
+    "Dask, Ray basics",
+    "Job queues (RQ, Celery)",
+    "Backpressure, batching, rate limiting"
+]
+
+
+# ---------------------------------------
+# 3️⃣5️⃣ DATA ENGINEERING FORMATS
+# ---------------------------------------
+"""
+Definition:
+Efficient columnar and binary formats for analytics.
+"""
+TOPICS = [
+    "Parquet, Arrow, ORC",
+    "feather, pickle caveats",
+    "fast I/O with pyarrow"
+]
+
+
+# ---------------------------------------
+# 3️⃣6️⃣ NUMERICS & SCIENTIFIC COMPUTING
+# ---------------------------------------
+"""
+Definition:
+High-performance numerical Python.
+"""
+TOPICS = [
+    "NumPy broadcasting & vectorization",
+    "Numba/Cython acceleration",
+    "SciPy optimization & stats"
+]
+
+
+# ---------------------------------------
+# 3️⃣7️⃣ NLP & TEXT PIPELINES
+# ---------------------------------------
+"""
+Definition:
+Language processing and embeddings.
+"""
+TOPICS = [
+    "spaCy pipelines, tokenization",
+    "NLTK basics, regex cleaning",
+    "Transformers usage (Hugging Face)"
+]
+
+
+# ---------------------------------------
+# 3️⃣8️⃣ GRAPH & GEOSPATIAL
+# ---------------------------------------
+"""
+Definition:
+Network analysis and mapping.
+"""
+TOPICS = [
+    "NetworkX graphs & algorithms",
+    "GeoPandas, Shapely geometry",
+    "Coordinate reference systems (CRS)"
+]
+
+
+# ---------------------------------------
+# 3️⃣9️⃣ MICROSERVICES & FASTAPI PATTERNS
+# ---------------------------------------
+"""
+Definition:
+Production-grade API design and resilience.
+"""
+TOPICS = [
+    "Routers, dependencies, background tasks",
+    "Pydantic models & validation",
+    "Rate limits, retries, circuit breakers"
+]
+
+
+# ---------------------------------------
+# 4️⃣0️⃣ PACKAGING & SUPPLY CHAIN
+# ---------------------------------------
+"""
+Definition:
+Modern packaging and reproducible builds.
+"""
+TOPICS = [
+    "pyproject.toml (PEP 517/518)",
+    "Poetry/pip-tools lockfiles",
+    "Wheels, build backends, twine"
+]
+
+
+# ===============================
+# 🧱 OBJECT-ORIENTED PROGRAMMING (OOP)
+# ===============================
+
+# ---------------------------------------
+# 1️⃣ OOP FOUNDATIONS
+# ---------------------------------------
+"""
+Definition:
+Programming paradigm that models software as interacting objects with state (attributes) and behavior (methods).
+"""
+TOPICS = [
+    "Object, Class, Instance",
+    "State (attributes) vs Behavior (methods)",
+    "Message passing (method calls)"
+]
+
+
+# ---------------------------------------
+# 2️⃣ CLASSES & OBJECTS
+# ---------------------------------------
+"""
+Definition:
+Classes define blueprints; objects are concrete instances of those blueprints.
+"""
+TOPICS = [
+    "class definition, constructors (__init__)",
+    "self, instance creation",
+    "Method calls and attribute access (dot notation)"
+]
+
+
+# ---------------------------------------
+# 3️⃣ ENCAPSULATION
+# ---------------------------------------
+"""
+Definition:
+Hiding internal state; expose controlled interfaces.
+"""
+TOPICS = [
+    "Public / Protected / Private naming conventions (_attr, __attr)",
+    "Getters/Setters vs @property",
+    "Information hiding, invariants"
+]
+
+
+# ---------------------------------------
+# 4️⃣ INHERITANCE
+# ---------------------------------------
+"""
+Definition:
+Acquire behavior/state from a base class to reuse/extend functionality.
+"""
+TOPICS = [
+    "Single vs Multiple inheritance",
+    "super() and cooperative inheritance",
+    "When to prefer composition over inheritance"
+]
+
+
+# ---------------------------------------
+# 5️⃣ POLYMORPHISM
+# ---------------------------------------
+"""
+Definition:
+Same interface, different implementations (method overriding).
+"""
+TOPICS = [
+    "Subtype polymorphism",
+    "Duck typing (Pythonic polymorphism)",
+    "Liskov Substitution Principle (LSP)"
+]
+
+
+# ---------------------------------------
+# 6️⃣ ABSTRACTION
+# ---------------------------------------
+"""
+Definition:
+Expose only essential features; hide implementation details.
+"""
+TOPICS = [
+    "abc.ABC, @abstractmethod",
+    "Interfaces vs Abstract classes",
+    "Designing minimal, stable contracts"
+]
+
+
+# ---------------------------------------
+# 7️⃣ CLASS VS INSTANCE DATA
+# ---------------------------------------
+"""
+Definition:
+Data owned by class vs data owned per instance.
+"""
+TOPICS = [
+    "Class attributes, instance attributes",
+    "Method types: instance, classmethod, staticmethod",
+    "Shared mutable state pitfalls"
+]
+
+
+# ---------------------------------------
+# 8️⃣ DUNDER (MAGIC) METHODS
+# ---------------------------------------
+"""
+Definition:
+Special methods for Python semantics & operator overloading.
+"""
+TOPICS = [
+    "__repr__, __str__, __eq__, __lt__, __hash__",
+    "__len__, __iter__, __next__",
+    "__enter__, __exit__ (context manager)",
+    "__call__, __getattr__, __setattr__",
+    "__add__, __mul__, rich comparisons"
+]
+
+
+# ---------------------------------------
+# 9️⃣ MRO & MULTIPLE INHERITANCE
+# ---------------------------------------
+"""
+Definition:
+Method Resolution Order determines lookup path for attributes/methods.
+"""
+TOPICS = [
+    "C3 linearization",
+    "super() correctness with MI",
+    "Diamond problem and mixins"
+]
+
+
+# ---------------------------------------
+# 🔟 COMPOSITION OVER INHERITANCE
+# ---------------------------------------
+"""
+Definition:
+Build complex objects by combining simpler ones (has-a) rather than is-a.
+"""
+TOPICS = [
+    "Delegation and wrappers",
+    "Aggregates and ownership",
+    "Fewer tight couplings vs inheritance hierarchies"
+]
+
+
+# ---------------------------------------
+# 1️⃣1️⃣ PROPERTIES & DESCRIPTORS
+# ---------------------------------------
+"""
+Definition:
+Computed/validated attributes and reusable attribute protocols.
+"""
+TOPICS = [
+    "@property, @x.setter, @x.deleter",
+    "Descriptor protocol: __get__, __set__, __delete__",
+    "Validation, lazy loading, caching"
+]
+
+
+# ---------------------------------------
+# 1️⃣2️⃣ DATA CLASSES & IMMUTABILITY
+# ---------------------------------------
+"""
+Definition:
+Boilerplate-free classes for data containers with optional immutability.
+"""
+TOPICS = [
+    "dataclasses.dataclass, field(default_factory=...)",
+    "frozen=True for immutability",
+    "eq, order, slots for performance"
+]
+
+
+# ---------------------------------------
+# 1️⃣3️⃣ TYPING WITH OOP
+# ---------------------------------------
+"""
+Definition:
+Static typing for class APIs and polymorphism.
+"""
+TOPICS = [
+    "typing: Protocol, TypedDict, Final",
+    "Generics with TypeVar",
+    "Structural typing vs nominal typing"
+]
+
+
+# ---------------------------------------
+# 1️⃣4️⃣ DESIGN PRINCIPLES (SOLID)
+# ---------------------------------------
+"""
+Definition:
+Guidelines for maintainable, extensible OOP designs.
+"""
+TOPICS = [
+    "Single Responsibility Principle",
+    "Open/Closed Principle",
+    "Liskov Substitution Principle",
+    "Interface Segregation Principle",
+    "Dependency Inversion Principle"
+]
+
+
+# ---------------------------------------
+# 1️⃣5️⃣ KEY DESIGN PATTERNS (PYTHONIC)
+# ---------------------------------------
+"""
+Definition:
+Reusable solutions to common design problems.
+"""
+TOPICS = [
+    "Factory / Abstract Factory (creation)",
+    "Builder (progressive construction)",
+    "Singleton (controlled instances, use carefully)",
+    "Adapter, Facade, Proxy (structural)",
+    "Strategy, Observer, Command (behavioral)",
+    "Repository, Unit of Work (DDD-flavored)"
+]
+
+
+# ---------------------------------------
+# 1️⃣6️⃣ MIXINS
+# ---------------------------------------
+"""
+Definition:
+Small, reusable classes to add focused behavior via MI.
+"""
+TOPICS = [
+    "Naming convention: SomethingMixin",
+    "Behavioral extensions (e.g., LoggingMixin)",
+    "Avoiding deep MI hierarchies"
+]
+
+
+# ---------------------------------------
+# 1️⃣7️⃣ EQUALITY, ORDERING & HASHING
+# ---------------------------------------
+"""
+Definition:
+Control comparisons and dictionary/set behavior.
+"""
+TOPICS = [
+    "__eq__, __ne__, __lt__ ... + @functools.total_ordering",
+    "__hash__ contract with equality",
+    "Value vs identity semantics"
+]
+
+
+# ---------------------------------------
+# 1️⃣8️⃣ COPY & CLONE SEMANTICS
+# ---------------------------------------
+"""
+Definition:
+Control object duplication safely.
+"""
+TOPICS = [
+    "copy.copy (shallow) vs copy.deepcopy",
+    "Customizing __copy__/__deepcopy__",
+    "Avoiding accidental shared state"
+]
+
+
+# ---------------------------------------
+# 1️⃣9️⃣ CONTEXT MANAGERS IN OOP
+# ---------------------------------------
+"""
+Definition:
+Objects that define setup/teardown around a block.
+"""
+TOPICS = [
+    "__enter__/__exit__ patterns",
+    "contextlib.contextmanager (generator-based)",
+    "Resource safety (files, locks, transactions)"
+]
+
+
+# ---------------------------------------
+# 2️⃣0️⃣ ITERABLE, ITERATOR & COLLECTION APIS
+# ---------------------------------------
+"""
+Definition:
+Standard iteration protocols for your classes.
+"""
+TOPICS = [
+    "__iter__, __next__, __contains__",
+    "__len__, __getitem__, slicing",
+    "collections.abc interfaces"
+]
+
+
+# ---------------------------------------
+# 2️⃣1️⃣ EXCEPTIONS & CLASS HIERARCHIES
+# ---------------------------------------
+"""
+Definition:
+OOP-friendly error modeling with custom exception trees.
+"""
+TOPICS = [
+    "Base custom exception per module/domain",
+    "Granular subclasses for caller handling",
+    "Raising vs wrapping exceptions"
+]
+
+
+# ---------------------------------------
+# 2️⃣2️⃣ METACLASSES (ADVANCED)
+# ---------------------------------------
+"""
+Definition:
+Classes of classes: customize class creation behavior.
+"""
+TOPICS = [
+    "type, __new__, __init__ in metaclasses",
+    "Class registries, validation, auto-wiring",
+    "Prefer decorators/descriptors when simpler"
+]
+
+
+# ---------------------------------------
+# 2️⃣3️⃣ __SLOTS__ & MEMORY MODEL
+# ---------------------------------------
+"""
+Definition:
+Restrict attribute dict to save memory and speed access.
+"""
+TOPICS = [
+    "__slots__ to avoid __dict__",
+    "Trade-offs: flexibility vs performance",
+    "Interplay with dataclasses(slots=True)"
+]
+
+
+# ---------------------------------------
+# 2️⃣4️⃣ DEPENDENCY INJECTION (DI)
+# ---------------------------------------
+"""
+Definition:
+Provide dependencies from outside to reduce coupling & improve testability.
+"""
+TOPICS = [
+    "Constructor injection, setter injection",
+    "Inversion of Control (IoC)",
+    "Factories for wiring graphs"
+]
+
+
+# ---------------------------------------
+# 2️⃣5️⃣ TESTING OOP CODE
+# ---------------------------------------
+"""
+Definition:
+Unit/integration testing strategies for classes and hierarchies.
+"""
+TOPICS = [
+    "pytest/unittest structure",
+    "Mocking collaborators (unittest.mock)",
+    "Fakes, stubs, fixtures, contract tests"
+]
+
+
+# ---------------------------------------
+# 2️⃣6️⃣ THREAD SAFETY & CONCURRENCY
+# ---------------------------------------
+"""
+Definition:
+Design classes to be safe under concurrent access.
+"""
+TOPICS = [
+    "Locks, RLocks around critical sections",
+    "Immutable objects for safety",
+    "Reentrancy & contention considerations"
+]
+
+
+# ---------------------------------------
+# 2️⃣7️⃣ SERIALIZATION & PERSISTENCE
+# ---------------------------------------
+"""
+Definition:
+Convert objects to/from storable/transmittable forms.
+"""
+TOPICS = [
+    "dataclasses.asdict(), jsonable models",
+    "pickle caveats (security!)",
+    "pydantic models for validation/IO"
+]
+
+
+# ---------------------------------------
+# 2️⃣8️⃣ BOUNDARY DESIGN (DDD LITE)
+# ---------------------------------------
+"""
+Definition:
+Modeling with Entities, Value Objects, Aggregates.
+"""
+TOPICS = [
+    "Value Objects (immutable, equality by value)",
+    "Entities (identity over time)",
+    "Aggregate roots and invariants"
+]
+
+
+# ---------------------------------------
+# 2️⃣9️⃣ API & LIBRARY DESIGN
+# ---------------------------------------
+"""
+Definition:
+Designing class APIs that are stable, discoverable, and pythonic.
+"""
+TOPICS = [
+    "Fluent APIs vs simple methods",
+    "Clear naming, minimal surface area",
+    "Backwards compatibility strategies"
+]
+
+
+# ---------------------------------------
+# 3️⃣0️⃣ UML & MODELING BASICS
+# ---------------------------------------
+"""
+Definition:
+Visual representations to reason about OOP systems.
+"""
+TOPICS = [
+    "Class diagrams (associations, compositions)",
+    "Sequence diagrams for interactions",
+    "From diagrams to code (and back)"
+]
+
+
+# ===============================
+# 🧩 S.O.L.I.D PRINCIPLES (OOP DESIGN)
+# ===============================
+
+# ---------------------------------------
+# 1️⃣ S – SINGLE RESPONSIBILITY PRINCIPLE
+# ---------------------------------------
+"""
+Definition:
+A class should have only ONE reason to change — it must focus on a single responsibility or purpose.
+"""
+TOPICS = [
+    "Each class handles only one functionality (e.g., data saving, validation, logging).",
+    "Avoid 'God Classes' that manage multiple concerns.",
+    "Improves maintainability and readability.",
+    "Example: Separate 'UserService' (business logic) from 'UserRepository' (data access)."
+]
+
+
+# ---------------------------------------
+# 2️⃣ O – OPEN / CLOSED PRINCIPLE
+# ---------------------------------------
+"""
+Definition:
+Software entities (classes, modules, functions) should be OPEN for extension but CLOSED for modification.
+"""
+TOPICS = [
+    "Extend behavior using inheritance, composition, or interfaces instead of modifying existing code.",
+    "Use abstract base classes (abc module) or protocols for flexibility.",
+    "Example: Add new payment methods by subclassing 'PaymentProcessor' instead of editing it.",
+    "Prevents regressions when introducing new features."
+]
+
+
+# ---------------------------------------
+# 3️⃣ L – LISKOV SUBSTITUTION PRINCIPLE
+# ---------------------------------------
+"""
+Definition:
+Derived classes must be substitutable for their base classes without breaking functionality.
+"""
+TOPICS = [
+    "Subclasses should honor the contract of the base class.",
+    "Avoid changing expected behavior or throwing unexpected exceptions.",
+    "Example: 'Square' should not inherit 'Rectangle' if it violates dimension assumptions.",
+    "Ensures correctness when using polymorphism."
+]
+
+
+# ---------------------------------------
+# 4️⃣ I – INTERFACE SEGREGATION PRINCIPLE
+# ---------------------------------------
+"""
+Definition:
+Clients should not be forced to depend on interfaces they do not use.
+"""
+TOPICS = [
+    "Prefer multiple small, specific interfaces over one large general-purpose one.",
+    "Encourages composition of focused behaviors.",
+    "Example: Split 'IMachine' into 'IPrinter', 'IScanner', 'IFax' instead of one big interface.",
+    "Keeps classes lightweight and modular."
+]
+
+
+# ---------------------------------------
+# 5️⃣ D – DEPENDENCY INVERSION PRINCIPLE
+# ---------------------------------------
+"""
+Definition:
+High-level modules should not depend on low-level modules; both should depend on abstractions.
+"""
+TOPICS = [
+    "Use dependency injection: pass dependencies from outside instead of creating inside the class.",
+    "Rely on interfaces or abstract base classes, not concrete implementations.",
+    "Example: 'ReportGenerator' depends on 'IDataExporter' interface, not on a concrete 'PDFExporter'.",
+    "Enhances testability and reduces coupling."
+]
+
+
+# ---------------------------------------
+# 6️⃣ SOLID BENEFITS
+# ---------------------------------------
+"""
+Definition:
+Advantages of following SOLID design principles in Python OOP.
+"""
+TOPICS = [
+    "Promotes clean, modular, and testable code.",
+    "Facilitates scaling and feature addition without breaking existing logic.",
+    "Improves collaboration in large projects (clear contracts).",
+    "Foundation for clean architecture and design patterns."
+]
+
+
+# ---------------------------------------
+# 7️⃣ PYTHONIC IMPLEMENTATION PATTERNS
+# ---------------------------------------
+"""
+Definition:
+How SOLID principles map to Python features and idioms.
+"""
+TOPICS = [
+    "Abstract Base Classes (abc module) for Open/Closed and Dependency Inversion.",
+    "Duck Typing + Protocols for Interface Segregation.",
+    "Composition and mixins to enforce Single Responsibility.",
+    "Dependency Injection through function parameters or Pydantic models."
+]
+
+
+# ---------------------------------------
+# 8️⃣ COMMON VIOLATIONS TO AVOID
+# ---------------------------------------
+"""
+Definition:
+Typical mistakes that break SOLID principles.
+"""
+TOPICS = [
+    "Adding unrelated methods in a single class (SRP violation).",
+    "Editing existing logic instead of extending (OCP violation).",
+    "Subclasses overriding rules incorrectly (LSP violation).",
+    "Large interfaces or abstract classes (ISP violation).",
+    "Hardcoding dependencies inside classes (DIP violation)."
+]
+
+# ===============================
+# 📚 DATA STRUCTURES & ALGORITHMS (DSA)
+# ===============================
+
+# ---------------------------------------
+# 1️⃣ DSA FOUNDATIONS
+# ---------------------------------------
+"""
+Definition:
+Core techniques and structures to store data efficiently and solve problems optimally.
+"""
+TOPICS = [
+    "Problem modeling, constraints reading",
+    "Time & space trade-offs",
+    "Choosing right DS for the job"
+]
+
+
+# ---------------------------------------
+# 2️⃣ ASYMPTOTIC COMPLEXITY
+# ---------------------------------------
+"""
+Definition:
+Analyze performance with Big-O/Θ/Ω to compare algorithm growth.
+"""
+TOPICS = [
+    "Big-O, Big-Theta, Big-Omega",
+    "Worst/average/best case",
+    "Master Theorem (recurrences)"
+]
+
+
+# ---------------------------------------
+# 3️⃣ ARRAYS
+# ---------------------------------------
+"""
+Definition:
+Contiguous memory structure with O(1) index access.
+"""
+TOPICS = [
+    "Traversal, insert/delete (amortized)",
+    "Two-pointer patterns, prefix sums",
+    "Kadane, Dutch National Flag"
+]
+
+
+# ---------------------------------------
+# 4️⃣ STRINGS
+# ---------------------------------------
+"""
+Definition:
+Sequences of characters with specialized search/parse techniques.
+"""
+TOPICS = [
+    "Anagram, palindrome, run-length",
+    "Pattern matching (KMP, Z-algo)",
+    "Rolling hash (Rabin–Karp)"
+]
+
+
+# ---------------------------------------
+# 5️⃣ LINKED LISTS
+# ---------------------------------------
+"""
+Definition:
+Nodes connected by pointers; flexible inserts/deletes.
+"""
+TOPICS = [
+    "Singly, Doubly, Circular",
+    "Fast/slow pointer, cycle detect (Floyd)",
+    "Reverse, merge, rotate"
+]
+
+
+# ---------------------------------------
+# 6️⃣ STACKS
+# ---------------------------------------
+"""
+Definition:
+LIFO structure; useful for parsing and monotonic tricks.
+"""
+TOPICS = [
+    "Expression eval, valid parentheses",
+    "Monotonic stack (next greater)",
+    "Infix→Postfix, histogram max area"
+]
+
+
+# ---------------------------------------
+# 7️⃣ QUEUES & DEQUES
+# ---------------------------------------
+"""
+Definition:
+FIFO (queue) and double-ended (deque) structures.
+"""
+TOPICS = [
+    "Circular queue, bounded deque",
+    "Sliding window max (deque)",
+    "Producer/consumer modeling"
+]
+
+
+# ---------------------------------------
+# 8️⃣ HASHING (SETS & MAPS)
+# ---------------------------------------
+"""
+Definition:
+O(1) average membership/lookup via hash functions.
+"""
+TOPICS = [
+    "Collision: chaining, open addressing",
+    "Frequency maps, two-sum, dedup",
+    "Order vs unordered maps"
+]
+
+
+# ---------------------------------------
+# 9️⃣ HEAPS / PRIORITY QUEUES
+# ---------------------------------------
+"""
+Definition:
+Binary heap for fast min/max retrieval.
+"""
+TOPICS = [
+    "Heapify, k-largest/smallest",
+    "Median of stream (two heaps)",
+    "D-ary heaps, heap sort"
+]
+
+
+# ---------------------------------------
+# 🔟 TREES (BASIC)
+# ---------------------------------------
+"""
+Definition:
+Hierarchical acyclic structures with parent-child relations.
+"""
+TOPICS = [
+    "DFS/BFS traversals (pre/in/post/level)",
+    "Height, diameter, balance check",
+    "Serialization/deserialization"
+]
+
+
+# ---------------------------------------
+# 1️⃣1️⃣ BINARY SEARCH TREES (BST)
+# ---------------------------------------
+"""
+Definition:
+Ordered binary tree enabling logarithmic search.
+"""
+TOPICS = [
+    "Insert, delete, search",
+    "Kth smallest, LCA in BST",
+    "Self-balancing intro (AVL/Red-Black)"
+]
+
+
+# ---------------------------------------
+# 1️⃣2️⃣ TRIES (PREFIX TREES)
+# ---------------------------------------
+"""
+Definition:
+Tree keyed by characters for fast prefix queries.
+"""
+TOPICS = [
+    "Insert/search/prefix lookup",
+    "Autocomplete, word break",
+    "Bitwise trie for XOR"
+]
+
+
+# ---------------------------------------
+# 1️⃣3️⃣ SEGMENT TREE
+# ---------------------------------------
+"""
+Definition:
+Range query/update structure (logN).
+"""
+TOPICS = [
+    "Build, query, point/range updates",
+    "Lazy propagation",
+    "Min/Max/Sum, range gcd"
+]
+
+
+# ---------------------------------------
+# 1️⃣4️⃣ FENWICK TREE (BINARY INDEXED TREE)
+# ---------------------------------------
+"""
+Definition:
+Compact structure for prefix sums with logN ops.
+"""
+TOPICS = [
+    "Update, prefix query",
+    "Inversions count",
+    "Coordinate compression usage"
+]
+
+
+# ---------------------------------------
+# 1️⃣5️⃣ GRAPHS (REPRESENTATION)
+# ---------------------------------------
+"""
+Definition:
+Vertices + edges modeling relationships.
+"""
+TOPICS = [
+    "Adjacency list vs matrix",
+    "Directed/undirected, weighted",
+    "Sparse vs dense graphs"
+]
+
+
+# ---------------------------------------
+# 1️⃣6️⃣ GRAPH TRAVERSALS
+# ---------------------------------------
+"""
+Definition:
+Systematically visit nodes/edges for exploration.
+"""
+TOPICS = [
+    "BFS (shortest unweighted path)",
+    "DFS (components, cycles, times)",
+    "Connected components, bridges, articulation points"
+]
+
+
+# ---------------------------------------
+# 1️⃣7️⃣ SHORTEST PATHS
+# ---------------------------------------
+"""
+Definition:
+Find minimum-cost routes in graphs.
+"""
+TOPICS = [
+    "Dijkstra (non-negative weights)",
+    "Bellman-Ford (negative edges)",
+    "Floyd-Warshall (all-pairs)"
+]
+
+
+# ---------------------------------------
+# 1️⃣8️⃣ MINIMUM SPANNING TREE (MST)
+# ---------------------------------------
+"""
+Definition:
+Subset of edges connecting all nodes with min total cost.
+"""
+TOPICS = [
+    "Kruskal (DSU/Union-Find)",
+    "Prim (PQ/heap)",
+    "Cut & cycle properties"
+]
+
+
+# ---------------------------------------
+# 1️⃣9️⃣ TOPOLOGICAL SORT & DAG DP
+# ---------------------------------------
+"""
+Definition:
+Linear ordering of DAG nodes respecting edge direction.
+"""
+TOPICS = [
+    "Kahn’s algo (in-degree)",
+    "DFS ordering",
+    "Longest path / DP on DAGs"
+]
+
+
+# ---------------------------------------
+# 2️⃣0️⃣ UNION-FIND (DISJOINT SET)
+# ---------------------------------------
+"""
+Definition:
+Efficiently track components under unions.
+"""
+TOPICS = [
+    "Find with path compression",
+    "Union by rank/size",
+    "Applications: Kruskal, connectivity"
+]
+
+
+# ---------------------------------------
+# 2️⃣1️⃣ RECURSION & BACKTRACKING
+# ---------------------------------------
+"""
+Definition:
+Search via systematic trial with undo (state restore).
+"""
+TOPICS = [
+    "Subsets, permutations, combinations",
+    "N-Queens, Sudoku, partitions",
+    "Pruning, ordering, early exit"
+]
+
+
+# ---------------------------------------
+# 2️⃣2️⃣ DYNAMIC PROGRAMMING (DP)
+# ---------------------------------------
+"""
+Definition:
+Optimize overlapping subproblems with optimal substructure.
+"""
+TOPICS = [
+    "Top-down memoization vs bottom-up tabulation",
+    "1D/2D DP, state compression (bitmask DP)",
+    "Knapsack, LIS, edit distance, matrix path"
+]
+
+
+# ---------------------------------------
+# 2️⃣3️⃣ GREEDY ALGORITHMS
+# ---------------------------------------
+"""
+Definition:
+Make locally optimal choices aiming for global optimum.
+"""
+TOPICS = [
+    "Activity selection, interval scheduling",
+    "Huffman coding, coin change (canonical)",
+    "Proofs via exchange arguments"
+]
+
+
+# ---------------------------------------
+# 2️⃣4️⃣ SORTING
+# ---------------------------------------
+"""
+Definition:
+Ordering elements with various time/space guarantees.
+"""
+TOPICS = [
+    "Quick/Merge/Heap sort",
+    "Counting/Radix/Bucket (non-comparison)",
+    "Stability & in-place concerns"
+]
+
+
+# ---------------------------------------
+# 2️⃣5️⃣ BINARY SEARCH PATTERNS
+# ---------------------------------------
+"""
+Definition:
+Search on index/value/answer space with monotonicity.
+"""
+TOPICS = [
+    "Lower/upper bound variants",
+    "Search on answer (min feasible)",
+    "Binary search on real numbers"
+]
+
+
+# ---------------------------------------
+# 2️⃣6️⃣ SLIDING WINDOW & TWO-POINTERS
+# ---------------------------------------
+"""
+Definition:
+Maintain moving subarray/subsequence windows.
+"""
+TOPICS = [
+    "Fixed vs variable window",
+    "At-most/at-least counts",
+    "Longest/shortest subarray with constraints"
+]
+
+
+# ---------------------------------------
+# 2️⃣7️⃣ PREFIX/SUFFIX & DIFFERENCE ARRAYS
+# ---------------------------------------
+"""
+Definition:
+Precompute accumulations to answer range queries fast.
+"""
+TOPICS = [
+    "Prefix/suffix sums & mins/maxes",
+    "2D prefix sums",
+    "Range add via difference array"
+]
+
+
+# ---------------------------------------
+# 2️⃣8️⃣ BIT MANIPULATION
+# ---------------------------------------
+"""
+Definition:
+Operate at the bit level for speed and memory.
+"""
+TOPICS = [
+    "Set/clear/toggle/isolate bits",
+    "Bit DP, subset iteration",
+    "Tricks: x & (x-1), XOR idioms"
+]
+
+
+# ---------------------------------------
+# 2️⃣9️⃣ MATHEMATICS & NUMBER THEORY
+# ---------------------------------------
+"""
+Definition:
+Mathematical tools for combinatorics and modular tasks.
+"""
+TOPICS = [
+    "GCD/LCM, fast power (binexp)",
+    "Primes (Sieve), factorization",
+    "Combinatorics, modulo arithmetic (inverse, nCr)"
+]
+
+
+# ---------------------------------------
+# 3️⃣0️⃣ INTERVAL & SWEEP-LINE
+# ---------------------------------------
+"""
+Definition:
+Process events in sorted order to track active sets.
+"""
+TOPICS = [
+    "Merge intervals, meeting rooms",
+    "Line sweep with event points",
+    "Prefix of deltas (start+1, end-1)"
+]
+
+
+# ---------------------------------------
+# 3️⃣1️⃣ MONOTONIC QUEUE/STACK PATTERNS
+# ---------------------------------------
+"""
+Definition:
+Keep elements in increasing/decreasing order for O(1) amortized decisions.
+"""
+TOPICS = [
+    "Sliding window min/max",
+    "Stock span, rain water trapping",
+    "Next/prev greater/smaller"
+]
+
+
+# ---------------------------------------
+# 3️⃣2️⃣ ADVANCED GRAPH TOPICS
+# ---------------------------------------
+"""
+Definition:
+Deeper algorithms for structure and flow.
+"""
+TOPICS = [
+    "Top-k shortest paths (Yen), 0-1 BFS, Dial’s",
+    "SCC (Kosaraju/Tarjan)",
+    "Flows & cuts (Dinic, Edmonds-Karp), matching"
+]
+
+
+# ---------------------------------------
+# 3️⃣3️⃣ GEOMETRY BASICS
+# ---------------------------------------
+"""
+Definition:
+Spatial algorithms with numerical care.
+"""
+TOPICS = [
+    "Orientation (ccw), segment intersection",
+    "Convex hull (Graham/Monotone chain)",
+    "Closest pair (divide & conquer)"
+]
+
+
+# ---------------------------------------
+# 3️⃣4️⃣ PROBABILISTIC & RANDOMIZED
+# ---------------------------------------
+"""
+Definition:
+Algorithms using randomness for speed/simplicity.
+"""
+TOPICS = [
+    "Reservoir sampling",
+    "Randomized quickselect",
+    "Monte Carlo vs Las Vegas"
+]
+
+
+# ---------------------------------------
+# 3️⃣5️⃣ AMORTIZED ANALYSIS
+# ---------------------------------------
+"""
+Definition:
+Average cost per operation over a sequence.
+"""
+TOPICS = [
+    "Dynamic array resizing",
+    "Union-Find operations",
+    "Splay trees (intuition)"
+]
+
+
+# ---------------------------------------
+# 3️⃣6️⃣ CACHE & LOCALITY
+# ---------------------------------------
+"""
+Definition:
+Memory-aware techniques to speed real programs.
+"""
+TOPICS = [
+    "Blocking & tiling (matrix ops)",
+    "Iterative vs recursive locality",
+    "Data layout choices (AoS vs SoA)"
+]
+
+
+# ---------------------------------------
+# 3️⃣7️⃣ PARSING & AUTOMATA-LIKE
+# ---------------------------------------
+"""
+Definition:
+Stack/graph approaches to parse structured input.
+"""
+TOPICS = [
+    "Parentheses, RPN evaluation",
+    "Shunting-yard overview",
+    "Top-down vs bottom-up glimpses"
+]
+
+
+# ---------------------------------------
+# 3️⃣8️⃣ PRACTICAL ENGINEERING PATTERNS
+# ---------------------------------------
+"""
+Definition:
+Patterns that improve robustness and clarity in contests/interviews.
+"""
+TOPICS = [
+    "Guard clauses, invariants, asserts",
+    "Precomputation & memoization cache design",
+    "Stress testing & randomized tests"
+]
+
+
+# ---------------------------------------
+# 3️⃣9️⃣ I/O OPTIMIZATION
+# ---------------------------------------
+"""
+Definition:
+Speed up data ingestion/printing for large inputs.
+"""
+TOPICS = [
+    "Buffered I/O",
+    "Fast parsing (splitlines, sys.stdin)",
+    "StringBuilder patterns (join)"
+]
+
+
+# ---------------------------------------
+# 4️⃣0️⃣ TEMPLATE & SNIPPET TOOLBOX
+# ---------------------------------------
+"""
+Definition:
+Reusable micro-templates for common DSA tasks.
+"""
+TOPICS = [
+    "Binary search skeletons",
+    "DFS/BFS drivers",
+    "DP table patterns (1D/2D/rolling)"
+]
+
+# ===============================
+# 🧠 PROBLEM SOLVING (LOGICAL & ANALYTICAL THINKING)
+# ===============================
+
+# ---------------------------------------
+# 1️⃣ PROBLEM-SOLVING FOUNDATIONS
+# ---------------------------------------
+"""
+Definition:
+A structured, analytical approach to finding efficient and correct solutions to computational or logical challenges.
+"""
+TOPICS = [
+    "Understanding problem requirements and constraints",
+    "Breaking complex problems into subproblems",
+    "Top-down vs bottom-up thinking",
+    "Identifying edge cases and test scenarios"
+]
+
+
+# ---------------------------------------
+# 2️⃣ PROBLEM ANALYSIS
+# ---------------------------------------
+"""
+Definition:
+Deeply understanding what the problem asks, inputs/outputs, and hidden conditions.
+"""
+TOPICS = [
+    "Reading comprehension and requirement mapping",
+    "Restating the problem in your own words",
+    "Identifying constraints and expected complexity",
+    "Exploring possible data structure fits"
+]
+
+
+# ---------------------------------------
+# 3️⃣ PATTERN IDENTIFICATION
+# ---------------------------------------
+"""
+Definition:
+Recognizing underlying patterns or repetitive structures that simplify solutions.
+"""
+TOPICS = [
+    "Common patterns: sliding window, recursion, backtracking, divide & conquer",
+    "Reducing complex problems into known templates",
+    "Detecting mathematical or logical patterns"
+]
+
+
+# ---------------------------------------
+# 4️⃣ ALGORITHM SELECTION
+# ---------------------------------------
+"""
+Definition:
+Choosing the most suitable algorithmic approach for performance and clarity.
+"""
+TOPICS = [
+    "Brute-force → optimized transition",
+    "Greedy vs Dynamic Programming vs Divide & Conquer",
+    "When to use recursion vs iteration",
+    "Evaluating trade-offs between time and memory"
+]
+
+
+# ---------------------------------------
+# 5️⃣ COMPLEXITY ANALYSIS
+# ---------------------------------------
+"""
+Definition:
+Measuring algorithm performance to ensure scalability.
+"""
+TOPICS = [
+    "Big O, Big Theta, Big Omega",
+    "Time complexity (nested loops, recursion depth)",
+    "Space complexity (stack, auxiliary storage)",
+    "Optimizing by reducing redundant computations"
+]
+
+
+# ---------------------------------------
+# 6️⃣ MATHEMATICAL REASONING
+# ---------------------------------------
+"""
+Definition:
+Using logic, arithmetic, and number theory to simplify or model problems.
+"""
+TOPICS = [
+    "Modular arithmetic, prime numbers, GCD/LCM",
+    "Combinatorics and probability basics",
+    "Arithmetic progressions, geometric progressions",
+    "Counting and arrangement principles"
+]
+
+
+# ---------------------------------------
+# 7️⃣ LOGICAL THINKING
+# ---------------------------------------
+"""
+Definition:
+Applying reasoning to deduce step-by-step solutions logically.
+"""
+TOPICS = [
+    "Cause-effect tracing (debugging and dry runs)",
+    "Conditional reasoning (if-then-else chains)",
+    "Contradiction and elimination methods",
+    "Critical thinking and assumption testing"
+]
+
+
+# ---------------------------------------
+# 8️⃣ PSEUDOCODE & ALGORITHM DESIGN
+# ---------------------------------------
+"""
+Definition:
+Translating logic into structured algorithm steps before coding.
+"""
+TOPICS = [
+    "Writing readable pseudocode",
+    "Top-down design approach",
+    "Algorithm correctness and invariants",
+    "Converting pseudocode into real Python"
+]
+
+
+# ---------------------------------------
+# 9️⃣ RECURSION & DIVIDE & CONQUER
+# ---------------------------------------
+"""
+Definition:
+Breaking a large problem into smaller subproblems until solvable directly.
+"""
+TOPICS = [
+    "Base and recursive cases",
+    "Recurrence relations and tree height",
+    "Binary search, merge sort, quick sort",
+    "Tail recursion and memoization"
+]
+
+
+# ---------------------------------------
+# 🔟 DYNAMIC PROGRAMMING APPROACH
+# ---------------------------------------
+"""
+Definition:
+Storing previous computations to avoid recomputation in overlapping subproblems.
+"""
+TOPICS = [
+    "Tabulation vs memoization",
+    "1D and 2D DP structures",
+    "Common DP problems: knapsack, LIS, matrix path, coin change",
+    "State representation and transition"
+]
+
+
+# ---------------------------------------
+# 1️⃣1️⃣ GREEDY & OPTIMIZATION STRATEGIES
+# ---------------------------------------
+"""
+Definition:
+Selecting locally optimal choices to reach global optimum.
+"""
+TOPICS = [
+    "Greedy choice property and optimal substructure",
+    "Activity selection, interval scheduling, coin change",
+    "Proof of correctness via exchange arguments"
+]
+
+
+# ---------------------------------------
+# 1️⃣2️⃣ BACKTRACKING
+# ---------------------------------------
+"""
+Definition:
+Exploring all possibilities by undoing partial solutions when invalid.
+"""
+TOPICS = [
+    "DFS-style exploration",
+    "N-Queens, Sudoku, subset generation",
+    "Constraint pruning to reduce search space",
+    "Recursive decision trees"
+]
+
+
+# ---------------------------------------
+# 1️⃣3️⃣ SIMULATION & IMPLEMENTATION
+# ---------------------------------------
+"""
+Definition:
+Mimicking a process step-by-step to find results, often used in tricky problems.
+"""
+TOPICS = [
+    "State tracking using loops or arrays",
+    "Event-driven simulations",
+    "Edge case simulation (board games, queues)",
+    "Optimizing I/O in simulation problems"
+]
+
+
+# ---------------------------------------
+# 1️⃣4️⃣ CASE ANALYSIS & EDGE CASES
+# ---------------------------------------
+"""
+Definition:
+Predicting and validating rare or extreme input conditions.
+"""
+TOPICS = [
+    "Boundary values, empty inputs, single elements",
+    "Maximum/minimum constraints testing",
+    "Floating point precision and overflow handling",
+    "Corner-case reasoning before coding"
+]
+
+
+# ---------------------------------------
+# 1️⃣5️⃣ PROBLEM DECOMPOSITION
+# ---------------------------------------
+"""
+Definition:
+Breaking big problems into manageable submodules.
+"""
+TOPICS = [
+    "Modular function design",
+    "Helper functions for subtasks",
+    "Reusability and readability",
+    "Abstraction layers in problem solving"
+]
+
+
+# ---------------------------------------
+# 1️⃣6️⃣ TEST CASE & DRY RUN ANALYSIS
+# ---------------------------------------
+"""
+Definition:
+Manually or mentally verifying algorithm correctness.
+"""
+TOPICS = [
+    "Table-based dry run of input/output flow",
+    "Boundary and random test cases",
+    "Debug print checkpoints",
+    "Unit testing small components"
+]
+
+
+# ---------------------------------------
+# 1️⃣7️⃣ OPTIMIZATION TECHNIQUES
+# ---------------------------------------
+"""
+Definition:
+Improving algorithm speed or memory efficiency.
+"""
+TOPICS = [
+    "Memoization, pruning, caching results",
+    "Precomputation & prefix arrays",
+    "Reducing constants in loops",
+    "Lazy evaluation techniques"
+]
+
+
+# ---------------------------------------
+# 1️⃣8️⃣ CREATIVE & UNCONVENTIONAL THINKING
+# ---------------------------------------
+"""
+Definition:
+Using pattern recognition, lateral thinking, and reverse engineering to approach unique problems.
+"""
+TOPICS = [
+    "Transforming the problem (geometry ↔ array ↔ graph)",
+    "Inverting operations for reverse solving",
+    "Reframing question into known problem types",
+    "Breaking assumptions to explore new solutions"
+]
+
+
+# ---------------------------------------
+# 1️⃣9️⃣ DEBUGGING & ERROR DIAGNOSIS
+# ---------------------------------------
+"""
+Definition:
+Finding and fixing logical, runtime, or edge-case errors systematically.
+"""
+TOPICS = [
+    "Print-based debugging and assertion checks",
+    "Binary search on bug (bisect method)",
+    "Debugger tools and visualization",
+    "Root cause isolation"
+]
+
+
+# ---------------------------------------
+# 2️⃣0️⃣ COMPETITIVE PROGRAMMING MINDSET
+# ---------------------------------------
+"""
+Definition:
+Sharpening time-bound problem-solving and optimization under constraints.
+"""
+TOPICS = [
+    "Reading problem fast and understanding constraints",
+    "Choosing DS/Algorithm templates instantly",
+    "Practicing category-based problem sets",
+    "Time management and partial scoring strategy"
+]
+
+
+# ---------------------------------------
+# 2️⃣1️⃣ COMMUNICATION & EXPLANATION
+# ---------------------------------------
+"""
+Definition:
+Clearly explaining approach, thought process, and trade-offs.
+"""
+TOPICS = [
+    "Describing step-by-step reasoning in interviews",
+    "Using complexity terms (O(n log n), O(1) space)",
+    "Comparing alternatives and choosing one logically",
+    "Visual diagrams or pseudocode narration"
+]
+
+
+# ---------------------------------------
+# 2️⃣2️⃣ STRATEGY FOR INTERVIEWS
+# ---------------------------------------
+"""
+Definition:
+Optimizing approach for coding interviews or DSA rounds.
+"""
+TOPICS = [
+    "Clarify input-output and edge cases",
+    "Start brute-force → optimize iteratively",
+    "Code cleanly and modularly",
+    "Test quickly and explain trade-offs"
+]
+
+
+# ---------------------------------------
+# 2️⃣3️⃣ PROBLEM-SOLVING FRAMEWORK (5-STEP)
+# ---------------------------------------
+"""
+Definition:
+General reusable workflow to solve any coding challenge.
+"""
+TOPICS = [
+    "Step 1 → Understand problem deeply",
+    "Step 2 → Break into smaller parts / identify patterns",
+    "Step 3 → Select best DS/Algorithm",
+    "Step 4 → Write clean, modular code",
+    "Step 5 → Test and optimize"
+]
+
+
+# ---------------------------------------
+# 2️⃣4️⃣ TOOLS & PRACTICE PLATFORMS
+# ---------------------------------------
+"""
+Definition:
+Practical resources to build strong problem-solving intuition.
+"""
+TOPICS = [
+    "LeetCode, HackerRank, Codeforces, AtCoder",
+    "Visualgo, PythonTutor for tracing logic",
+    "Project Euler (math-heavy challenges)",
+    "Competitive programming contests (ICPC, KickStart)"
+]
+
+
+# ---------------------------------------
+# 2️⃣5️⃣ GROWTH & MINDSET
+# ---------------------------------------
+"""
+Definition:
+Continuous improvement philosophy for mastering problem solving.
+"""
+TOPICS = [
+    "Solve similar patterns across problems",
+    "Analyze others’ code and editorial solutions",
+    "Focus on consistency over quantity",
+    "Think like a problem designer, not just solver"
+]
+
+# ===============================
+# ⚙️ FASTAPI, FLASK, API DESIGN (REST & GRAPHQL)
+# ===============================
+
+# ---------------------------------------
+# 1️⃣ WEB FOUNDATIONS (WSGI vs ASGI)
+# ---------------------------------------
+"""
+Definition:
+Execution interfaces between Python apps and servers: WSGI (sync, Flask) vs ASGI (async-capable, FastAPI).
+"""
+TOPICS = [
+    "WSGI (Gunicorn/uWSGI) vs ASGI (Uvicorn/Hypercorn)",
+    "Sync vs Async I/O trade-offs",
+    "Choosing stack by workload (CPU vs I/O bound)"
+]
+
+
+# ---------------------------------------
+# 2️⃣ FLASK CORE
+# ---------------------------------------
+"""
+Definition:
+Lightweight WSGI microframework with explicit, opt-in components.
+"""
+TOPICS = [
+    "App factory pattern, Blueprints",
+    "Request/Response, g, current_app",
+    "Jinja templates (optional for APIs), CLI"
+]
+
+
+# ---------------------------------------
+# 3️⃣ FASTAPI CORE
+# ---------------------------------------
+"""
+Definition:
+ASGI framework with Pydantic validation and automatic OpenAPI docs.
+"""
+TOPICS = [
+    "Path/Query/Body params with type hints",
+    "Dependency Injection (Depends)",
+    "Auto-docs: /docs (Swagger), /redoc"
+]
+
+
+# ---------------------------------------
+# 4️⃣ ROUTING & CONTROLLERS
+# ---------------------------------------
+"""
+Definition:
+Map HTTP paths to handlers; organize endpoints by resource/domain.
+"""
+TOPICS = [
+    "Flask Blueprints / FastAPI APIRouter",
+    "Path params, query params, matrix of CRUD routes",
+    "Route naming, tags, prefix versioning"
+]
+
+
+# ---------------------------------------
+# 5️⃣ REQUEST VALIDATION & SCHEMAS
+# ---------------------------------------
+"""
+Definition:
+Strict data contracts for inputs/outputs to ensure correctness.
+"""
+TOPICS = [
+    "Pydantic models (BaseModel, field validators)",
+    "Marshmallow/Flask-Pydantic alternatives",
+    "Custom validators, enum types, coercion"
+]
+
+
+# ---------------------------------------
+# 6️⃣ RESPONSE MODELS & ERROR HANDLING
+# ---------------------------------------
+"""
+Definition:
+Consistent, typed responses and structured errors.
+"""
+TOPICS = [
+    "Pydantic response_model, status codes",
+    "Global exception handlers, Problem+JSON",
+    "Error envelopes (code, message, details)"
+]
+
+
+# ---------------------------------------
+# 7️⃣ AUTH & AUTHZ
+# ---------------------------------------
+"""
+Definition:
+Identity (auth) and permissions (authz) for secure endpoints.
+"""
+TOPICS = [
+    "JWT (access/refresh), cookie vs header",
+    "OAuth2/OIDC, scopes/roles",
+    "API keys, HMAC signatures, CSRF basics"
+]
+
+
+# ---------------------------------------
+# 8️⃣ DEPENDENCY INJECTION (FASTAPI)
+# ---------------------------------------
+"""
+Definition:
+Composable parameter providers for config, DB sessions, auth, etc.
+"""
+TOPICS = [
+    "Depends() with callables/classes",
+    "Lifespan events for startup/shutdown",
+    "Per-request vs app-scoped resources"
+]
+
+
+# ---------------------------------------
+# 9️⃣ MIDDLEWARE & HOOKS
+# ---------------------------------------
+"""
+Definition:
+Cross-cutting concerns around requests/responses.
+"""
+TOPICS = [
+    "Flask before_request/after_request",
+    "FastAPI/Starlette middleware pipeline",
+    "CORS, gzip, request ID, timing"
+]
+
+
+# ---------------------------------------
+# 🔟 DATABASE ACCESS & ORM
+# ---------------------------------------
+"""
+Definition:
+Persistent storage patterns with transactions and models.
+"""
+TOPICS = [
+    "SQLAlchemy (sync/async), session scope",
+    "Alembic migrations",
+    "N+1 avoidance (joinedload/selectinload)"
+]
+
+
+# ---------------------------------------
+# 1️⃣1️⃣ ASYNC I/O & CONCURRENCY
+# ---------------------------------------
+"""
+Definition:
+Non-blocking handlers for scalable I/O-bound APIs.
+"""
+TOPICS = [
+    "async def endpoints, await, Task groups",
+    "Blocking calls offloaded (run_in_executor)",
+    "Connection pools (DB/HTTP), backpressure"
+]
+
+
+# ---------------------------------------
+# 1️⃣2️⃣ BACKGROUND TASKS & SCHEDULING
+# ---------------------------------------
+"""
+Definition:
+Run side jobs outside the request lifecycle.
+"""
+TOPICS = [
+    "FastAPI BackgroundTasks",
+    "Task queues (Celery/RQ/Arq) and retries",
+    "Cron scheduling (APScheduler)"
+]
+
+
+# ---------------------------------------
+# 1️⃣3️⃣ CACHING & RATE LIMITING
+# ---------------------------------------
+"""
+Definition:
+Improve latency and protect resources.
+"""
+TOPICS = [
+    "HTTP caching (ETag/Last-Modified, Cache-Control)",
+    "Server-side cache (Redis), key design",
+    "Sliding window / token bucket rate limits"
+]
+
+
+# ---------------------------------------
+# 1️⃣4️⃣ OBSERVABILITY (LOGS, METRICS, TRACES)
+# ---------------------------------------
+"""
+Definition:
+Operational visibility for debugging and SLOs.
+"""
+TOPICS = [
+    "Structured logging (JSON), correlation IDs",
+    "Prometheus metrics, RED/USE dashboards",
+    "OpenTelemetry tracing across services"
+]
+
+
+# ---------------------------------------
+# 1️⃣5️⃣ API DESIGN — REST
+# ---------------------------------------
+"""
+Definition:
+Resource-oriented HTTP APIs with predictable semantics.
+"""
+TOPICS = [
+    "Nouns, plural resources, sub-resources",
+    "Idempotency (PUT/DELETE), safe methods (GET)",
+    "Filtering, sorting, fields, pagination (cursor/offset)"
+]
+
+
+# ---------------------------------------
+# 1️⃣6️⃣ API DESIGN — GRAPHQL
+# ---------------------------------------
+"""
+Definition:
+Schema-driven query language enabling client-controlled data selection.
+"""
+TOPICS = [
+    "Schema → Query/Mutation/Subscription",
+    "Type system, input types, enums, unions",
+    "N+1 problem, DataLoader batching"
+]
+
+
+# ---------------------------------------
+# 1️⃣7️⃣ GRAPHQL IN PYTHON
+# ---------------------------------------
+"""
+Definition:
+Implement GraphQL servers with Python libs.
+"""
+TOPICS = [
+    "Strawberry / Ariadne / Graphene",
+    "ASGI integration with FastAPI",
+    "Auth, persisted queries, depth/complexity limits"
+]
+
+
+# ---------------------------------------
+# 1️⃣8️⃣ PAGINATION, VERSIONING, HYPERMEDIA
+# ---------------------------------------
+"""
+Definition:
+Evolving APIs safely and returning large result sets.
+"""
+TOPICS = [
+    "Offset vs Cursor pagination, RFC 5988 Link headers",
+    "URI versioning vs header-based vs media-type",
+    "HATEOAS links for discoverability"
+]
+
+
+# ---------------------------------------
+# 1️⃣9️⃣ CONTRACTS & DOCUMENTATION
+# ---------------------------------------
+"""
+Definition:
+Machine-readable API specs and human-friendly docs.
+"""
+TOPICS = [
+    "OpenAPI generation (FastAPI), Swagger/Redoc",
+    "Flask-Smorest / apispec",
+    "Postman/Insomnia collections, examples"
+]
+
+
+# ---------------------------------------
+# 2️⃣0️⃣ SECURITY HARDENING
+# ---------------------------------------
+"""
+Definition:
+Protect APIs against common threats and misconfigurations.
+"""
+TOPICS = [
+    "CORS rules, HTTPS/TLS, HSTS",
+    "Input sanitization, SSRF and path traversal guards",
+    "Headers: CSP, X-Frame-Options, rate limits"
+]
+
+
+# ---------------------------------------
+# 2️⃣1️⃣ FILE UPLOADS & STREAMING
+# ---------------------------------------
+"""
+Definition:
+Handle large payloads efficiently and safely.
+"""
+TOPICS = [
+    "Multipart handling, size limits, virus scanning hooks",
+    "Chunked upload/download, range requests",
+    "Streaming responses (iterate over large data)"
+]
+
+
+# ---------------------------------------
+# 2️⃣2️⃣ WEBHOOKS & EVENTING
+# ---------------------------------------
+"""
+Definition:
+Push-based integrations triggered by events.
+"""
+TOPICS = [
+    "HMAC-signed webhooks, replay protection",
+    "Idempotency keys, retry/backoff policies",
+    "Outbox pattern for reliability"
+]
+
+
+# ---------------------------------------
+# 2️⃣3️⃣ TESTING STRATEGY
+# ---------------------------------------
+"""
+Definition:
+Confidence in correctness, contracts, and performance.
+"""
+TOPICS = [
+    "pytest + TestClient (FastAPI/Starlette), Flask test client",
+    "Unit vs integration vs contract tests",
+    "Schema snapshots, load testing (Locust/k6)"
+]
+
+
+# ---------------------------------------
+# 2️⃣4️⃣ PROJECT STRUCTURE & CONFIG
+# ---------------------------------------
+"""
+Definition:
+Maintainable, environment-safe layout for services.
+"""
+TOPICS = [
+    "app/routers/, services/, repositories/, schemas/",
+    "pydantic-settings / dynaconf for config",
+    "12-factor: env vars, stateless processes"
+]
+
+
+# ---------------------------------------
+# 2️⃣5️⃣ DEPLOYMENT & CONTAINERS
+# ---------------------------------------
+"""
+Definition:
+Run APIs reliably in staging/production.
+"""
+TOPICS = [
+    "ASGI: Uvicorn workers via Gunicorn (uvicorn.workers.UvicornWorker)",
+    "Dockerfiles, health checks, readiness/liveness",
+    "Kubernetes ingress, autoscaling, zero-downtime"
+]
+
+
+# ---------------------------------------
+# 2️⃣6️⃣ PERFORMANCE & TUNING
+# ---------------------------------------
+"""
+Definition:
+Latency and throughput optimizations.
+"""
+TOPICS = [
+    "Keep-alive, HTTP/2, gzip/br compression",
+    "DB pool sizing, asyncio tasks, uvloop",
+    "Profiling (py-spy, scalene), flamegraphs"
+]
+
+
+# ---------------------------------------
+# 2️⃣7️⃣ MIGRATING: FLASK ↔ FASTAPI
+# ---------------------------------------
+"""
+Definition:
+Strategy to move between stacks with minimal disruption.
+"""
+TOPICS = [
+    "Strangle-fig pattern (route by route)",
+    "ASGI adapters for legacy WSGI apps",
+    "Shared domain layer, keep contracts stable"
+]
+
+
+# ---------------------------------------
+# 2️⃣8️⃣ GRAPHQL vs REST — WHEN TO USE WHAT
+# ---------------------------------------
+"""
+Definition:
+Selection guidance based on product and client needs.
+"""
+TOPICS = [
+    "REST: cacheability, simplicity, CDN-friendly",
+    "GraphQL: complex UIs, avoid over/under-fetching",
+    "Hybrid systems: REST for infra, GraphQL for composition"
+]
+
+
+# ---------------------------------------
+# 2️⃣9️⃣ IDIOMATIC PYDANTIC (v1/v2)
+# ---------------------------------------
+"""
+Definition:
+Effective model design for validation and serialization.
+"""
+TOPICS = [
+    "model_config / Config, validators/field_validators",
+    "from_attributes/orm_mode",
+    "TypedDict vs BaseModel trade-offs"
+]
+
+
+# ---------------------------------------
+# 3️⃣0️⃣ CLEAN CONTRACTS & DX
+# ---------------------------------------
+"""
+Definition:
+APIs that are predictable, discoverable, and delightful for consumers.
+"""
+TOPICS = [
+    "Consistent naming, error shapes, pagination schema",
+    "Use examples, examples, examples",
+    "Deprecation policy and changelogs"
+]
+
+# ===============================
+# 🗄️ DATA & PERSISTENCE
+# (SQL, PostgreSQL, MongoDB, ORMs: SQLAlchemy / Django ORM / Tortoise ORM)
+# ===============================
+
+# ---------------------------------------
+# 1️⃣ DATA & PERSISTENCE FOUNDATIONS
+# ---------------------------------------
+"""
+Definition:
+Persistence refers to storing and managing data permanently beyond program runtime.
+"""
+TOPICS = [
+    "Volatile vs Non-volatile data",
+    "Databases vs Filesystem storage",
+    "Relational (SQL) vs Non-relational (NoSQL)",
+    "ACID and BASE principles"
+]
+
+
+# ---------------------------------------
+# 2️⃣ SQL BASICS
+# ---------------------------------------
+"""
+Definition:
+Structured Query Language — used to interact with relational databases.
+"""
+TOPICS = [
+    "DDL (CREATE, ALTER, DROP)",
+    "DML (SELECT, INSERT, UPDATE, DELETE)",
+    "DCL (GRANT, REVOKE), TCL (COMMIT, ROLLBACK)",
+    "Primary, Foreign Keys, Constraints, Indexes"
+]
+
+
+# ---------------------------------------
+# 3️⃣ RELATIONAL MODEL
+# ---------------------------------------
+"""
+Definition:
+Organizing data into tables linked by relationships.
+"""
+TOPICS = [
+    "1NF, 2NF, 3NF normalization",
+    "Entity-Relationship (ER) modeling",
+    "One-to-One, One-to-Many, Many-to-Many relations",
+    "Joins (INNER, LEFT, RIGHT, FULL, CROSS)"
+]
+
+
+# ---------------------------------------
+# 4️⃣ ADVANCED SQL QUERIES
+# ---------------------------------------
+"""
+Definition:
+Efficient query patterns for analysis and complex transformations.
+"""
+TOPICS = [
+    "Subqueries and CTEs (WITH clause)",
+    "Window functions (ROW_NUMBER, RANK, LAG)",
+    "Aggregate functions and GROUP BY",
+    "Views, Materialized Views"
+]
+
+
+# ---------------------------------------
+# 5️⃣ TRANSACTIONS & CONCURRENCY
+# ---------------------------------------
+"""
+Definition:
+Ensuring data integrity during concurrent access.
+"""
+TOPICS = [
+    "ACID: Atomicity, Consistency, Isolation, Durability",
+    "Isolation levels (READ COMMITTED, SERIALIZABLE, etc.)",
+    "Deadlocks, optimistic/pessimistic locking",
+    "Transaction management in ORM layers"
+]
+
+
+# ---------------------------------------
+# 6️⃣ INDEXING & QUERY OPTIMIZATION
+# ---------------------------------------
+"""
+Definition:
+Techniques to speed up data access and query execution.
+"""
+TOPICS = [
+    "B-tree, Hash, and GIN indexes",
+    "EXPLAIN / ANALYZE usage",
+    "Covering indexes and partial indexes",
+    "Avoiding full table scans, caching plans"
+]
+
+
+# ---------------------------------------
+# 7️⃣ POSTGRESQL ADVANCED FEATURES
+# ---------------------------------------
+"""
+Definition:
+Modern open-source relational database with enterprise-grade capabilities.
+"""
+TOPICS = [
+    "Data types (JSONB, ARRAY, UUID, HSTORE)",
+    "Full-text search, indexing strategies (GIN/GIST)",
+    "CTEs, window functions, recursive queries",
+    "Partitioning and sharding, foreign data wrappers"
+]
+
+
+# ---------------------------------------
+# 8️⃣ DATABASE MIGRATIONS
+# ---------------------------------------
+"""
+Definition:
+Version-controlled schema evolution.
+"""
+TOPICS = [
+    "Alembic (SQLAlchemy), Django migrations",
+    "Creating reversible migrations",
+    "Data migrations vs schema migrations",
+    "Rollback and migration safety"
+]
+
+
+# ---------------------------------------
+# 9️⃣ CONNECTION POOLING & PERFORMANCE
+# ---------------------------------------
+"""
+Definition:
+Managing multiple database connections efficiently.
+"""
+TOPICS = [
+    "Connection pooling (SQLAlchemy engine, asyncpg pool)",
+    "Prepared statements and statement caching",
+    "Batch inserts and bulk updates",
+    "Handling DB connection limits"
+]
+
+
+# ---------------------------------------
+# 🔟 ORM (OBJECT RELATIONAL MAPPING)
+# ---------------------------------------
+"""
+Definition:
+Bridges Python objects with relational database tables.
+"""
+TOPICS = [
+    "Declarative base mapping (SQLAlchemy)",
+    "Model definition and metadata",
+    "Sessions, transactions, lazy/eager loading",
+    "Query builders and chaining"
+]
+
+
+# ---------------------------------------
+# 1️⃣1️⃣ SQLALCHEMY CORE
+# ---------------------------------------
+"""
+Definition:
+Low-level SQL construction and schema management.
+"""
+TOPICS = [
+    "Engine, MetaData, Table, Column",
+    "Select, Insert, Update, Delete expressions",
+    "Executing raw SQL safely",
+    "Reflection and autoloading schemas"
+]
+
+
+# ---------------------------------------
+# 1️⃣2️⃣ SQLALCHEMY ORM
+# ---------------------------------------
+"""
+Definition:
+Declarative layer mapping classes to database tables.
+"""
+TOPICS = [
+    "Base = declarative_base() pattern",
+    "Session lifecycle and Unit of Work",
+    "One-to-Many and Many-to-Many relationships",
+    "Hybrid attributes, association tables, joinedload"
+]
+
+
+# ---------------------------------------
+# 1️⃣3️⃣ DJANGO ORM
+# ---------------------------------------
+"""
+Definition:
+ORM integrated within Django framework with a high-level query API.
+"""
+TOPICS = [
+    "Model definitions (class Meta, fields)",
+    "QuerySet methods (filter, exclude, annotate)",
+    "ForeignKey, OneToOneField, ManyToManyField",
+    "Migrations and schema evolution (manage.py makemigrations)"
+]
+
+
+# ---------------------------------------
+# 1️⃣4️⃣ TORTOISE ORM (ASYNC)
+# ---------------------------------------
+"""
+Definition:
+Fully async ORM built for FastAPI and asyncio-based apps.
+"""
+TOPICS = [
+    "Model definition with fields and relationships",
+    "init_orm() setup and connection pooling",
+    "Async CRUD operations (await Model.filter().first())",
+    "Integration with FastAPI dependencies"
+]
+
+
+# ---------------------------------------
+# 1️⃣5️⃣ MONGODB BASICS
+# ---------------------------------------
+"""
+Definition:
+Document-oriented NoSQL database storing flexible JSON-like data.
+"""
+TOPICS = [
+    "Databases, collections, and documents",
+    "CRUD operations (insert_one, find, update_one)",
+    "Dynamic schema and BSON format",
+    "ObjectId, embedded documents, arrays"
+]
+
+
+# ---------------------------------------
+# 1️⃣6️⃣ MONGODB INDEXING & AGGREGATION
+# ---------------------------------------
+"""
+Definition:
+Efficient querying and analytical pipelines.
+"""
+TOPICS = [
+    "Compound indexes, TTL indexes",
+    "Aggregation framework (match, group, project)",
+    "Pipelines and lookups (joins)",
+    "Performance tuning with explain()"
+]
+
+
+# ---------------------------------------
+# 1️⃣7️⃣ ODM (OBJECT DOCUMENT MAPPERS)
+# ---------------------------------------
+"""
+Definition:
+Mapping MongoDB documents to Python models.
+"""
+TOPICS = [
+    "MongoEngine, Beanie, Motor ODMs",
+    "Async ODM support (Beanie with Pydantic)",
+    "Schema validation and indexes in models",
+    "CRUD operations and query expressions"
+]
+
+
+# ---------------------------------------
+# 1️⃣8️⃣ DATABASE DESIGN PRINCIPLES
+# ---------------------------------------
+"""
+Definition:
+Strategies for efficient, scalable data modeling.
+"""
+TOPICS = [
+    "Normalization vs Denormalization trade-offs",
+    "Entity relationships (ERD modeling)",
+    "Referential integrity and cascade rules",
+    "Data consistency vs availability (CAP theorem)"
+]
+
+
+# ---------------------------------------
+# 1️⃣9️⃣ CACHING & READ OPTIMIZATION
+# ---------------------------------------
+"""
+Definition:
+Improving performance by caching frequently accessed data.
+"""
+TOPICS = [
+    "In-memory caching (Redis/Memcached)",
+    "Query-level and object-level caching",
+    "Write-through and write-behind strategies",
+    "Invalidation and TTL management"
+]
+
+
+# ---------------------------------------
+# 2️⃣0️⃣ DATABASE SECURITY & BACKUPS
+# ---------------------------------------
+"""
+Definition:
+Protecting data integrity, confidentiality, and availability.
+"""
+TOPICS = [
+    "SQL injection prevention (parameterized queries)",
+    "Role-based access and SSL connections",
+    "Encryption at rest and in transit",
+    "Backups, replication, point-in-time recovery"
+]
+
+
+# ---------------------------------------
+# 2️⃣1️⃣ DATA MIGRATION & ETL
+# ---------------------------------------
+"""
+Definition:
+Moving, transforming, and loading data between systems.
+"""
+TOPICS = [
+    "ETL workflows (Extract, Transform, Load)",
+    "Pandas / Airflow / Dask pipelines",
+    "Incremental and full reload patterns",
+    "Data validation and reconciliation"
+]
+
+
+# ---------------------------------------
+# 2️⃣2️⃣ MULTI-DB & SHARDING
+# ---------------------------------------
+"""
+Definition:
+Splitting large datasets across databases for scalability.
+"""
+TOPICS = [
+    "Read replicas, write masters",
+    "Horizontal vs vertical scaling",
+    "Sharding keys and partition strategies",
+    "Cross-shard aggregation challenges"
+]
+
+
+# ---------------------------------------
+# 2️⃣3️⃣ DATA ACCESS LAYER ARCHITECTURE
+# ---------------------------------------
+"""
+Definition:
+Abstracting persistence logic for cleaner architecture.
+"""
+TOPICS = [
+    "Repository and Unit of Work patterns",
+    "Dependency injection for DB sessions",
+    "Separation of domain logic from persistence",
+    "Clean architecture layering (models → services → routes)"
+]
+
+
+# ---------------------------------------
+# 2️⃣4️⃣ ASYNC DATABASE INTEGRATION
+# ---------------------------------------
+"""
+Definition:
+High-performance, non-blocking I/O data access.
+"""
+TOPICS = [
+    "asyncpg, databases library, Tortoise ORM",
+    "Connection pools and transaction isolation",
+    "Awaiting DB I/O safely in async contexts",
+    "Handling async context managers with DB sessions"
+]
+
+
+# ---------------------------------------
+# 2️⃣5️⃣ MONITORING & MAINTENANCE
+# ---------------------------------------
+"""
+Definition:
+Keeping databases healthy, available, and optimized.
+"""
+TOPICS = [
+    "Monitoring tools (pg_stat_statements, MongoDB Atlas)",
+    "Health checks, alert thresholds",
+    "Vacuuming, indexing, log rotation",
+    "Regular schema audits and data consistency checks"
+]
+
+# ===============================
+# 🏗️ SYSTEM DESIGN
+# (Scalability • Reliability • Performance) + Architectural Patterns
+# ===============================
+
+# ---------------------------------------
+# 1️⃣ SYSTEM DESIGN FOUNDATIONS
+# ---------------------------------------
+"""
+Definition:
+Principles and trade-offs to build large-scale, resilient, and performant systems.
+"""
+TOPICS = [
+    "Functional & non-functional requirements",
+    "Constraints: latency, throughput, cost, compliance",
+    "Back-of-the-envelope capacity planning"
+]
+
+
+# ---------------------------------------
+# 2️⃣ CAP & PACELC
+# ---------------------------------------
+"""
+Definition:
+Distributed-system trade-offs between Consistency, Availability, Partition tolerance (CAP) and
+latency/consistency under normal/partitioned operation (PACELC).
+"""
+TOPICS = [
+    "AP vs CP choices",
+    "PACELC: Else-Latency vs Else-Consistency",
+    "Use-case alignment (reads vs writes, criticality)"
+]
+
+
+# ---------------------------------------
+# 3️⃣ AVAILABILITY, RELIABILITY, DURABILITY
+# ---------------------------------------
+"""
+Definition:
+Keep systems usable (availability), correct over time (reliability), and data preserved (durability).
+"""
+TOPICS = [
+    "SLA/SLO/SLI definitions",
+    "Nines of availability (99.9%+)",
+    "MTBF, MTTR, incident budgets"
+]
+
+
+# ---------------------------------------
+# 4️⃣ LATENCY & THROUGHPUT
+# ---------------------------------------
+"""
+Definition:
+Response time and volume handled per unit time.
+"""
+TOPICS = [
+    "Tail latency (p95/p99)",
+    "Little’s Law (L = λW)",
+    "Queuing effects & head-of-line blocking"
+]
+
+
+# ---------------------------------------
+# 5️⃣ LOAD BALANCING
+# ---------------------------------------
+"""
+Definition:
+Distribute requests across multiple instances to improve availability & scaling.
+"""
+TOPICS = [
+    "L4 vs L7 balancers, anycast",
+    "Algorithms: round-robin, least-connections, EWMA",
+    "Health checks, sticky sessions"
+]
+
+
+# ---------------------------------------
+# 6️⃣ CACHING & CDNs
+# ---------------------------------------
+"""
+Definition:
+Store computed/fetched data closer to consumers to cut latency & load.
+"""
+TOPICS = [
+    "Client/server/edge caches, CDN",
+    "Cache keys, TTL, invalidation strategies",
+    "Write-through, write-back, refresh-ahead"
+]
+
+
+# ---------------------------------------
+# 7️⃣ DATABASE CHOICES
+# ---------------------------------------
+"""
+Definition:
+Pick storage by access pattern & guarantees.
+"""
+TOPICS = [
+    "SQL vs NoSQL (KV, doc, columnar, graph, time-series)",
+    "Indexing & query patterns",
+    "Hot partitions & distribution keys"
+]
+
+
+# ---------------------------------------
+# 8️⃣ REPLICATION & SHARDING
+# ---------------------------------------
+"""
+Definition:
+Scale reads/writes and improve availability by copying or partitioning data.
+"""
+TOPICS = [
+    "Leader-follower, multi-leader, leaderless",
+    "Geo-replication, quorum reads/writes",
+    "Shard key design, resharding, rebalancing"
+]
+
+
+# ---------------------------------------
+# 9️⃣ CONSISTENCY MODELS
+# ---------------------------------------
+"""
+Definition:
+How quickly replicas converge and what reads/writes see.
+"""
+TOPICS = [
+    "Strong vs eventual vs causal consistency",
+    "Read-your-writes, monotonic reads",
+    "Staleness & conflict resolution (CRDTs, LWW)"
+]
+
+
+# ---------------------------------------
+# 🔟 MESSAGING & STREAMING
+# ---------------------------------------
+"""
+Definition:
+Asynchronous communication & event pipelines for decoupling and scale.
+"""
+TOPICS = [
+    "Queues vs logs (RabbitMQ vs Kafka)",
+    "At-most/at-least/exactly-once semantics",
+    "Backpressure, consumer groups, partitions"
+]
+
+
+# ---------------------------------------
+# 1️⃣1️⃣ IDPOTENCY, RETRIES & CIRCUIT BREAKERS
+# ---------------------------------------
+"""
+Definition:
+Make operations safe to retry and prevent cascading failures.
+"""
+TOPICS = [
+    "Idempotency keys, deduplication",
+    "Exponential backoff + jitter",
+    "Circuit breaker, bulkhead, timeout budgets"
+]
+
+
+# ---------------------------------------
+# 1️⃣2️⃣ RATE LIMITING & QUOTAS
+# ---------------------------------------
+"""
+Definition:
+Protect services by bounding request rates and usage.
+"""
+TOPICS = [
+    "Token bucket, leaky bucket",
+    "Global vs per-tenant limits",
+    "Distributed counters & fairness"
+]
+
+
+# ---------------------------------------
+# 1️⃣3️⃣ API GATEWAYS & EDGE
+# ---------------------------------------
+"""
+Definition:
+Unified entry for routing, auth, throttling, and observability.
+"""
+TOPICS = [
+    "Gateway routing, canary headers",
+    "mTLS, JWT, WAF/DoS protections",
+    "GraphQL, REST, gRPC at the edge"
+]
+
+
+# ---------------------------------------
+# 1️⃣4️⃣ MICROSERVICES vs MONOLITH
+# ---------------------------------------
+"""
+Definition:
+Service decomposition vs single deployable with clear module boundaries.
+"""
+TOPICS = [
+    "Team topology & domain boundaries",
+    "Operational overhead vs autonomy",
+    "When to modularize a monolith"
+]
+
+
+# ---------------------------------------
+# 1️⃣5️⃣ HEXAGONAL / CLEAN ARCHITECTURE
+# ---------------------------------------
+"""
+Definition:
+Ports & adapters for domain-centric, testable systems.
+"""
+TOPICS = [
+    "Domain layer isolation",
+    "Adapters for DB, message bus, HTTP",
+    "Use-cases vs controllers"
+]
+
+
+# ---------------------------------------
+# 1️⃣6️⃣ CQRS & EVENT SOURCING
+# ---------------------------------------
+"""
+Definition:
+Separate read/write models; store events as the source of truth.
+"""
+TOPICS = [
+    "Read models & projections",
+    "Rebuild state from event log",
+    "Temporal queries & audit trails"
+]
+
+
+# ---------------------------------------
+# 1️⃣7️⃣ SAGA PATTERN (DISTRIBUTED TRANSACTIONS)
+# ---------------------------------------
+"""
+Definition:
+Orchestrate long-lived, multi-service workflows with compensations.
+"""
+TOPICS = [
+    "Choreography vs orchestration",
+    "Compensating actions & timeouts",
+    "Outbox & transaction log tailing"
+]
+
+
+# ---------------------------------------
+# 1️⃣8️⃣ SERVICE MESH & SIDE-CAR
+# ---------------------------------------
+"""
+Definition:
+Offload cross-cutting concerns via proxies.
+"""
+TOPICS = [
+    "mTLS, retries, timeouts, circuit-breaking",
+    "Observability without code changes",
+    "Policy & traffic management"
+]
+
+
+# ---------------------------------------
+# 1️⃣9️⃣ OBSERVABILITY (LOGS, METRICS, TRACES)
+# ---------------------------------------
+"""
+Definition:
+See inside systems to debug and meet SLOs.
+"""
+TOPICS = [
+    "Structured logs, correlation IDs",
+    "RED/USE metrics, SLO dashboards",
+    "Distributed tracing (OpenTelemetry)"
+]
+
+
+# ---------------------------------------
+# 2️⃣0️⃣ PERFORMANCE ENGINEERING
+# ---------------------------------------
+"""
+Definition:
+Diagnose and optimize bottlenecks across the stack.
+"""
+TOPICS = [
+    "Profiling (CPU, memory, I/O), flame graphs",
+    "Serialization/compression choices",
+    "Kernel/network tuning, HTTP/2/3"
+]
+
+
+# ---------------------------------------
+# 2️⃣1️⃣ STORAGE SYSTEMS & INDEXING
+# ---------------------------------------
+"""
+Definition:
+Persistence internals that impact scale & latency.
+"""
+TOPICS = [
+    "LSM-tree (SSTables) vs B-Tree trade-offs",
+    "Compaction & write amplification",
+    "Columnar stores & vectorized scans"
+]
+
+
+# ---------------------------------------
+# 2️⃣2️⃣ SEARCH & ANALYTICS
+# ---------------------------------------
+"""
+Definition:
+Text search and analytical querying at scale.
+"""
+TOPICS = [
+    "Inverted indexes (Elasticsearch/OpenSearch)",
+    "OLAP cubes, star/snowflake schema",
+    "Pre-aggregation, materialized views"
+]
+
+
+# ---------------------------------------
+# 2️⃣3️⃣ GEO-DISTRIBUTION
+# ---------------------------------------
+"""
+Definition:
+Place compute/data near users while managing consistency & cost.
+"""
+TOPICS = [
+    "Active-active vs active-passive",
+    "Data locality, geo-sharding",
+    "Latency-based routing, anycast DNS"
+]
+
+
+# ---------------------------------------
+# 2️⃣4️⃣ MULTI-TENANCY & ISOLATION
+# ---------------------------------------
+"""
+Definition:
+Serve many customers securely & efficiently.
+"""
+TOPICS = [
+    "Shared vs siloed vs pooled models",
+    "Noisy neighbor control, quotas",
+    "Per-tenant keys and encryption"
+]
+
+
+# ---------------------------------------
+# 2️⃣5️⃣ SECURITY BASICS
+# ---------------------------------------
+"""
+Definition:
+Protect identity, data, and transport.
+"""
+TOPICS = [
+    "AuthN/Z, least privilege, secret management",
+    "OWASP Top 10, SSRF, CSRF, injection",
+    "Encryption in transit/at rest, KMS"
+]
+
+
+# ---------------------------------------
+# 2️⃣6️⃣ DATA INTEGRITY & SCHEMA EVOLUTION
+# ---------------------------------------
+"""
+Definition:
+Change data contracts safely over time.
+"""
+TOPICS = [
+    "Backward/forward compatibility",
+    "Schema registry (Avro/Protobuf/JSON)",
+    "Zero-downtime migrations"
+]
+
+
+# ---------------------------------------
+# 2️⃣7️⃣ DEPLOYMENTS & RELEASE STRATEGY
+# ---------------------------------------
+"""
+Definition:
+Ship changes safely and continuously.
+"""
+TOPICS = [
+    "Blue/green, canary, feature flags",
+    "Progressive delivery & rollback",
+    "Immutable images, reproducible builds"
+]
+
+
+# ---------------------------------------
+# 2️⃣8️⃣ CONTAINERS & ORCHESTRATION
+# ---------------------------------------
+"""
+Definition:
+Package and run services reliably at scale.
+"""
+TOPICS = [
+    "Docker images, minimal bases",
+    "Kubernetes: HPA, liveness/readiness, affinity",
+    "Node autoscaling, bin packing"
+]
+
+
+# ---------------------------------------
+# 2️⃣9️⃣ INFRASTRUCTURE AS CODE
+# ---------------------------------------
+"""
+Definition:
+Declarative, versioned infra for repeatability.
+"""
+TOPICS = [
+    "Terraform, CloudFormation, Pulumi",
+    "GitOps, drift detection",
+    "Policy as code (OPA)"
+]
+
+
+# ---------------------------------------
+# 3️⃣0️⃣ CHAOS & RESILIENCE TESTING
+# ---------------------------------------
+"""
+Definition:
+Inject failures to validate assumptions and SLOs.
+"""
+TOPICS = [
+    "Fault injection (latency, packet loss)",
+    "GameDays, steady-state hypotheses",
+    "Bulkhead & fallback effectiveness"
+]
+
+
+# ---------------------------------------
+# 3️⃣1️⃣ DISASTER RECOVERY (DR)
+# ---------------------------------------
+"""
+Definition:
+Recover from region-scale failures within RTO/RPO.
+"""
+TOPICS = [
+    "Backups, point-in-time restore",
+    "Warm/cold standby, pilot light",
+    "DR runbooks & regular drills"
+]
+
+
+# ---------------------------------------
+# 3️⃣2️⃣ COST & EFFICIENCY
+# ---------------------------------------
+"""
+Definition:
+Engineer for performance per dollar.
+"""
+TOPICS = [
+    "Right-sizing instances, autoscaling policies",
+    "Tiered storage, data lifecycle",
+    "Cost observability, budgets, showback"
+]
+
+
+# ---------------------------------------
+# 3️⃣3️⃣ BATCH vs STREAM PROCESSING
+# ---------------------------------------
+"""
+Definition:
+Choose processing model by latency and correctness needs.
+"""
+TOPICS = [
+    "Lambda/Kappa architectures",
+    "Exactly-once with idempotent sinks",
+    "Stateful stream processing (Flink/Spark)"
+]
+
+
+# ---------------------------------------
+# 3️⃣4️⃣ REAL-TIME DELIVERY
+# ---------------------------------------
+"""
+Definition:
+Push updates with persistent connections.
+"""
+TOPICS = [
+    "WebSockets, SSE, gRPC streaming",
+    "Fanout/fanin, topic multiplexing",
+    "Presence & ordering guarantees"
+]
+
+
+# ---------------------------------------
+# 3️⃣5️⃣ REQUEST ROUTING & API DESIGN AT SCALE
+# ---------------------------------------
+"""
+Definition:
+Structure endpoints and route traffic predictably.
+"""
+TOPICS = [
+    "Resource modeling, pagination & filtering",
+    "Idempotency & safe methods",
+    "Versioning & deprecation strategy"
+]
+
+
+# ---------------------------------------
+# 3️⃣6️⃣ TEST STRATEGY AT SCALE
+# ---------------------------------------
+"""
+Definition:
+Confidence from unit to region-level tests.
+"""
+TOPICS = [
+    "Contract tests, schema snapshots",
+    "Load & soak testing (p95/p99 goals)",
+    "Shadow traffic, replay testing"
+]
+
+# ===============================
+# ☁️ AWS • 🔁 CI/CD • 📦 DOCKER • ☸️ KUBERNETES • 👁️ OBSERVABILITY
+# ===============================
+
+# ---------------------------------------
+# 1️⃣ CLOUD & AWS FOUNDATIONS
+# ---------------------------------------
+"""
+Definition:
+Core AWS concepts, global infrastructure and shared responsibility.
+"""
+TOPICS = [
+    "Regions, AZs, Edge locations",
+    "Shared Responsibility Model",
+    "Well-Architected Framework (Pillars)",
+    "Accounts, Organizations, SCPs"
+]
+
+# ---------------------------------------
+# 2️⃣ AWS IAM & SECURITY BASICS
+# ---------------------------------------
+"""
+Definition:
+Identity, access control, and secure-by-default posture.
+"""
+TOPICS = [
+    "Users, Roles, Policies (JSON), STS",
+    "Least privilege, permission boundaries",
+    "KMS keys, Secrets Manager, Parameter Store",
+    "CloudTrail, Config, GuardDuty, Security Hub"
+]
+
+# ---------------------------------------
+# 3️⃣ NETWORKING ON AWS
+# ---------------------------------------
+"""
+Definition:
+Private networking, routing, and connectivity.
+"""
+TOPICS = [
+    "VPC, Subnets (public/private), Route Tables",
+    "Internet/NAT Gateways, VPC Endpoints",
+    "Security Groups vs NACLs",
+    "Hybrid: Direct Connect, Site-to-Site VPN"
+]
+
+# ---------------------------------------
+# 4️⃣ COMPUTE ON AWS
+# ---------------------------------------
+"""
+Definition:
+Elastic compute choices by workload.
+"""
+TOPICS = [
+    "EC2 families, AMIs, Autoscaling Groups",
+    "ECS (Fargate/EC2), EKS",
+    "Lambda (serverless compute)",
+    "Spot, Savings Plans, cost strategies"
+]
+
+# ---------------------------------------
+# 5️⃣ STORAGE & CDN
+# ---------------------------------------
+"""
+Definition:
+Durable object storage, block/file, and edge delivery.
+"""
+TOPICS = [
+    "S3 (classes, lifecycle, versioning, SSE)",
+    "EBS, EFS, FSx",
+    "CloudFront (caching, invalidations, OAC)",
+    "Glacier archiving"
+]
+
+# ---------------------------------------
+# 6️⃣ DATA & DATABASES
+# ---------------------------------------
+"""
+Definition:
+Managed databases and analytics on AWS.
+"""
+TOPICS = [
+    "RDS/Aurora (HA, read replicas, Multi-AZ)",
+    "DynamoDB (PK/SK, GSI/LSI, DAX)",
+    "ElastiCache (Redis/Memcached)",
+    "OpenSearch, Athena, Glue, Lake Formation"
+]
+
+# ---------------------------------------
+# 7️⃣ INTEGRATION & EVENTING
+# ---------------------------------------
+"""
+Definition:
+Decoupled communication and orchestration.
+"""
+TOPICS = [
+    "SQS, SNS, EventBridge",
+    "API Gateway (REST/HTTP/WebSocket)",
+    "Step Functions (orchestration)",
+    "AppConfig, Feature flags"
+]
+
+# ---------------------------------------
+# 8️⃣ OBSERVABILITY ON AWS (NATIVE)
+# ---------------------------------------
+"""
+Definition:
+Built-in monitoring and auditing.
+"""
+TOPICS = [
+    "CloudWatch (logs, metrics, alarms, dashboards)",
+    "X-Ray tracing",
+    "CloudTrail (audit), Config (drift rules)",
+    "Health Dashboard, personal health events"
+]
+
+# ---------------------------------------
+# 9️⃣ CI/CD FOUNDATIONS
+# ---------------------------------------
+"""
+Definition:
+Automated build, test, and release pipelines.
+"""
+TOPICS = [
+    "Continuous Integration vs Delivery vs Deployment",
+    "Artifact management, semantic versioning",
+    "Trunk-based development, branch strategies",
+    "Feature flags, canary/blue-green"
+]
+
+# ---------------------------------------
+# 🔟 CI/CD TOOLS & PIPELINES
+# ---------------------------------------
+"""
+Definition:
+Popular CI/CD platforms and patterns.
+"""
+TOPICS = [
+    "GitHub Actions, GitLab CI, Jenkins",
+    "AWS CodeCommit/Build/Deploy/Pipeline",
+    "Pipeline stages: lint→test→scan→build→package→deploy",
+    "Caching, matrix builds, required checks"
+]
+
+# ---------------------------------------
+# 1️⃣1️⃣ QUALITY & SECURITY IN PIPELINES
+# ---------------------------------------
+"""
+Definition:
+Shift-left testing and supply-chain security.
+"""
+TOPICS = [
+    "Unit/integration/e2e tests, coverage gates",
+    "SAST/DAST/Dependency scanning, SBOM",
+    "Secrets scanning, signing (cosign), provenance",
+    "Policy-as-code gates (OPA/Conftest)"
+]
+
+# ---------------------------------------
+# 1️⃣2️⃣ INFRASTRUCTURE AS CODE (IaC)
+# ---------------------------------------
+"""
+Definition:
+Versioned, repeatable infrastructure changes.
+"""
+TOPICS = [
+    "Terraform (modules, workspaces), CDK, CloudFormation",
+    "Remote state & locking",
+    "Drift detection, plan reviews",
+    "Immutable infra, change sets"
+]
+
+# ---------------------------------------
+# 1️⃣3️⃣ DOCKER BASICS
+# ---------------------------------------
+"""
+Definition:
+Containerizing apps with portable images.
+"""
+TOPICS = [
+    "Images, containers, layers, union FS",
+    "Dockerfile instructions (FROM/RUN/COPY/CMD/ENTRYPOINT)",
+    "Build context, .dockerignore",
+    "Tagged images & registries"
+]
+
+# ---------------------------------------
+# 1️⃣4️⃣ DOCKER ADVANCED
+# ---------------------------------------
+"""
+Definition:
+Efficient builds and production-grade containers.
+"""
+TOPICS = [
+    "Multi-stage builds, distroless images",
+    "Healthchecks, signals, PID 1",
+    "Volumes & bind mounts, networks",
+    "Compose for local dev"
+]
+
+# ---------------------------------------
+# 1️⃣5️⃣ CONTAINER REGISTRIES
+# ---------------------------------------
+"""
+Definition:
+Storing and distributing container images.
+"""
+TOPICS = [
+    "ECR (lifecycle policies, scan on push)",
+    "Docker Hub, GHCR/GLCR",
+    "Image retention and cleanup",
+    "Private vs public repos"
+]
+
+# ---------------------------------------
+# 1️⃣6️⃣ KUBERNETES CORE
+# ---------------------------------------
+"""
+Definition:
+Declarative container orchestration.
+"""
+TOPICS = [
+    "Pods, ReplicaSets, Deployments",
+    "Services (ClusterIP/NodePort/LoadBalancer)",
+    "Ingress & Ingress Controllers",
+    "Namespaces, RBAC, ServiceAccounts"
+]
+
+# ---------------------------------------
+# 1️⃣7️⃣ KUBERNETES CONFIG & STATE
+# ---------------------------------------
+"""
+Definition:
+App configuration, secrets, and persistence.
+"""
+TOPICS = [
+    "ConfigMaps, Secrets (encryption, external secrets)",
+    "PVC/PV, StorageClasses, StatefulSets",
+    "InitContainers, sidecars",
+    "Probes (liveness/readiness/startup)"
+]
+
+# ---------------------------------------
+# 1️⃣8️⃣ K8S SCHEDULING & SCALING
+# ---------------------------------------
+"""
+Definition:
+Resource management and elasticity.
+"""
+TOPICS = [
+    "Requests/limits, QoS classes",
+    "HPA/VPA, Cluster Autoscaler",
+    "Taints/tolerations, affinity/anti-affinity",
+    "Pod disruption budgets"
+]
+
+# ---------------------------------------
+# 1️⃣9️⃣ K8S DELIVERY & EXTENSIBILITY
+# ---------------------------------------
+"""
+Definition:
+Templating, packaging, and platform features.
+"""
+TOPICS = [
+    "Helm charts, Kustomize overlays",
+    "Operators/CRDs",
+    "GitOps (Argo CD/Flux)",
+    "Progressive delivery (Argo Rollouts, Flagger)"
+]
+
+# ---------------------------------------
+# 2️⃣0️⃣ K8S SECURITY
+# ---------------------------------------
+"""
+Definition:
+Hardening clusters and workloads.
+"""
+TOPICS = [
+    "NetworkPolicies, PodSecurity/PSA",
+    "Admission controllers, OPA/Gatekeeper",
+    "Image policies, runtime security (Falco)",
+    "Secrets at rest (KMS), IR/forensics basics"
+]
+
+# ---------------------------------------
+# 2️⃣1️⃣ OBSERVABILITY BASICS
+# ---------------------------------------
+"""
+Definition:
+Make systems measurable and diagnosable.
+"""
+TOPICS = [
+    "Logs, Metrics, Traces (three pillars)",
+    "SLO/SLI/SLA, error budgets",
+    "Blackbox vs whitebox monitoring",
+    "Alert fatigue reduction, runbooks"
+]
+
+# ---------------------------------------
+# 2️⃣2️⃣ OPEN TELEMETRY & METRICS
+# ---------------------------------------
+"""
+Definition:
+Vendor-neutral telemetry collection.
+"""
+TOPICS = [
+    "OpenTelemetry SDK/Collector",
+    "Prometheus exposition, scraping, recording rules",
+    "Grafana dashboards, alerting",
+    "Histogram/summary, RED/USE methods"
+]
+
+# ---------------------------------------
+# 2️⃣3️⃣ LOGGING PIPELINES
+# ---------------------------------------
+"""
+Definition:
+Centralized, structured logs with correlation.
+"""
+TOPICS = [
+    "EFK/ELK stacks (Fluent Bit/Beats → Elasticsearch/OpenSearch → Kibana)",
+    "JSON logs, correlation IDs, trace IDs",
+    "Sampling vs retention policies",
+    "PII handling & compliance"
+]
+
+# ---------------------------------------
+# 2️⃣4️⃣ DISTRIBUTED TRACING
+# ---------------------------------------
+"""
+Definition:
+Follow requests across services to find latency hot-spots.
+"""
+TOPICS = [
+    "Trace/span model, context propagation",
+    "Jaeger/Tempo/Zipkin backends",
+    "DB/HTTP client instrumentation",
+    "p95/p99 tail analysis"
+]
+
+# ---------------------------------------
+# 2️⃣5️⃣ RELIABILITY & RELEASE STRATEGIES
+# ---------------------------------------
+"""
+Definition:
+Ship safely and recover fast.
+"""
+TOPICS = [
+    "Blue/green, canary, shadow traffic",
+    "Rollback and feature toggles",
+    "GameDays, chaos experiments",
+    "Postmortems & blameless culture"
+]
+
+# ---------------------------------------
+# 2️⃣6️⃣ COST & PERFORMANCE OPTIMIZATION
+# ---------------------------------------
+"""
+Definition:
+Engineer for efficiency and predictable spend.
+"""
+TOPICS = [
+    "Right-sizing instances/pods, autoscaling policies",
+    "Caching (CDN/app/db), connection pooling",
+    "EBS/EFS/S3 class choices, lifecycle rules",
+    "Cost dashboards, budgets, anomaly detection"
+]
+
+# ---------------------------------------
+# 2️⃣7️⃣ EDGE & GLOBAL DELIVERY
+# ---------------------------------------
+"""
+Definition:
+Low-latency global experiences.
+"""
+TOPICS = [
+    "CloudFront with Lambda@Edge/Function URLs",
+    "Route 53 (latency/geo routing, health checks)",
+    "Origin failover, multi-region act/act",
+    "Client hints, HTTP/2/3, compression"
+]
+
+# ---------------------------------------
+# 2️⃣8️⃣ SECURITY CHECKLIST (END-TO-END)
+# ---------------------------------------
+"""
+Definition:
+Minimum bar for secure pipelines and platforms.
+"""
+TOPICS = [
+    "IAM least privilege, MFA, key rotation",
+    "Private networking & SGs, WAF, Shield",
+    "Image scanning, SBOM, signing, provenance",
+    "Secret management, encrypted at rest/in transit"
+]
+
+# ---------------------------------------
+# 2️⃣9️⃣ REF ARCHITECTURES
+# ---------------------------------------
+"""
+Definition:
+Battle-tested blueprints to start from.
+"""
+TOPICS = [
+    "3-tier web on AWS with RDS/ElastiCache",
+    "EKS + ALB Ingress + ExternalDNS + Cert-Manager",
+    "Serverless APIs (API GW + Lambda + DynamoDB)",
+    "Data platform (S3 Lake + Glue + Athena + EMR)"
+]
+
+# ---------------------------------------
+# 3️⃣0️⃣ DAY-2 OPERATIONS
+# ---------------------------------------
+"""
+Definition:
+Keeping systems healthy after launch.
+"""
+TOPICS = [
+    "Backups, DR (RTO/RPO), PITR",
+    "Patch/upgrade strategy (nodes, runtimes)",
+    "Rotate creds/certs, prune images/resources",
+    "Capacity reviews, reliability drills"
+]
+
+
+# ===============================
+# ⚛️ REACT • 🦾 TYPESCRIPT
+# ===============================
+
+# ---------------------------------------
+# 1️⃣ REACT FOUNDATIONS
+# ---------------------------------------
+"""
+Definition:
+Core concepts for building component-based UIs with predictable data flow.
+"""
+TOPICS = [
+    "JSX, Virtual DOM, Reconciliation",
+    "Components (Function vs Class — prefer Function)",
+    "One-way data flow, immutability",
+    "Props vs State basics"
+]
+
+
+# ---------------------------------------
+# 2️⃣ TYPESCRIPT ESSENTIALS
+# ---------------------------------------
+"""
+Definition:
+Typed superset of JS that adds static types for safer, maintainable code.
+"""
+TOPICS = [
+    "Basic types (string, number, boolean, null/undefined, unknown, never)",
+    "Interfaces vs Types, Type Aliases",
+    "Union/Intersection, Literal types, Enums",
+    "Generics, Utility Types (Partial, Pick, Omit, Record)"
+]
+
+
+# ---------------------------------------
+# 3️⃣ PROJECT SETUP & TOOLING
+# ---------------------------------------
+"""
+Definition:
+Scaffolding and dev tooling for React + TS apps.
+"""
+TOPICS = [
+    "Vite / Create React App / Next.js",
+    "tsconfig.json, target/module, path aliases",
+    "ESLint + TypeScript ESLint, Prettier",
+    "Absolute imports, barrels (index.ts)"
+]
+
+
+# ---------------------------------------
+# 4️⃣ COMPONENT DESIGN
+# ---------------------------------------
+"""
+Definition:
+Writing small, reusable, pure components with clear contracts.
+"""
+TOPICS = [
+    "Props typing (readonly, optional, default props)",
+    "Children patterns (ReactNode, ReactElement)",
+    "Presentational vs Container components",
+    "Composition over inheritance"
+]
+
+
+# ---------------------------------------
+# 5️⃣ HOOKS (CORE)
+# ---------------------------------------
+"""
+Definition:
+Functions that hook into React state and lifecycle in function components.
+"""
+TOPICS = [
+    "useState, useEffect, useRef",
+    "useMemo, useCallback (memoization)",
+    "useContext, useReducer",
+    "Rules of Hooks, dependency arrays"
+]
+
+
+# ---------------------------------------
+# 6️⃣ HOOKS (ADVANCED & CUSTOM)
+# ---------------------------------------
+"""
+Definition:
+Composing reusable logic via custom hooks with TypeScript.
+"""
+TOPICS = [
+    "Custom hooks with generic params",
+    "Stabilizing dependencies, avoiding stale closures",
+    "Media/query hooks, event hooks, data hooks",
+    "Testing hooks (renderHook)"
+]
+
+
+# ---------------------------------------
+# 7️⃣ STATE MANAGEMENT
+# ---------------------------------------
+"""
+Definition:
+Managing state across components and app-wide.
+"""
+TOPICS = [
+    "Local vs Derived state",
+    "Context API (typed contexts)",
+    "Redux Toolkit (RTK) with TS",
+    "Zustand/Jotai/Recoil patterns"
+]
+
+
+# ---------------------------------------
+# 8️⃣ SERVER STATE & DATA FETCHING
+# ---------------------------------------
+"""
+Definition:
+Managing async server cache separate from client UI state.
+"""
+TOPICS = [
+    "React Query/TanStack Query (queries, mutations, caching)",
+    "SWR basics",
+    "Error/retry policies, pagination, infinite queries",
+    "Typing API responses and loaders"
+]
+
+
+# ---------------------------------------
+# 9️⃣ FORMS & VALIDATION
+# ---------------------------------------
+"""
+Definition:
+Building accessible, type-safe form flows.
+"""
+TOPICS = [
+    "Controlled vs Uncontrolled inputs",
+    "React Hook Form with TS (FieldValues, Resolver)",
+    "Schema validation (Zod/Yup) + inference to TS",
+    "Error messages, touched/dirty states"
+]
+
+
+# ---------------------------------------
+# 🔟 ROUTING
+# ---------------------------------------
+"""
+Definition:
+Client-side navigation and data-aware routes.
+"""
+TOPICS = [
+    "React Router v6 (Routes, Outlet, useLoaderData)",
+    "Nested routes, dynamic params, loaders/actions",
+    "Code-split routes (lazy, Suspense)",
+    "Type-safe route params"
+]
+
+
+# ---------------------------------------
+# 1️⃣1️⃣ PERFORMANCE OPTIMIZATION
+# ---------------------------------------
+"""
+Definition:
+Reduce re-renders, shrink bundles, and smooth interactions.
+"""
+TOPICS = [
+    "memo, useMemo, useCallback correctly",
+    "React DevTools Profiler, flamegraphs",
+    "Code splitting, dynamic import(), prefetch/preload",
+    "Avoiding prop drilling, virtualization (react-window)"
+]
+
+
+# ---------------------------------------
+# 1️⃣2️⃣ ERROR HANDLING & BOUNDARIES
+# ---------------------------------------
+"""
+Definition:
+Contain failures and provide graceful fallbacks.
+"""
+TOPICS = [
+    "ErrorBoundary components (class or use-error-boundary libs)",
+    "try/catch in async handlers",
+    "Suspense fallbacks, loading states",
+    "Global error toasts/logging"
+]
+
+
+# ---------------------------------------
+# 1️⃣3️⃣ ACCESSIBILITY (A11y)
+# ---------------------------------------
+"""
+Definition:
+Building inclusive UIs that work for all users.
+"""
+TOPICS = [
+    "Semantic HTML, ARIA roles",
+    "Keyboard navigation & focus management",
+    "Color contrast, reduced motion",
+    "Screen-reader testing"
+]
+
+
+# ---------------------------------------
+# 1️⃣4️⃣ STYLING STRATEGIES
+# ---------------------------------------
+"""
+Definition:
+Scalable, themeable styles for React apps.
+"""
+TOPICS = [
+    "CSS Modules, CSS-in-JS (styled-components, Emotion)",
+    "Tailwind CSS + class variance authority",
+    "Design tokens, theming, dark mode",
+    "Scoped styles vs global resets"
+]
+
+
+# ---------------------------------------
+# 1️⃣5️⃣ ANIMATIONS & INTERACTIONS
+# ---------------------------------------
+"""
+Definition:
+Delightful motion while keeping performance in check.
+"""
+TOPICS = [
+    "Framer Motion basics (motion.div, variants)",
+    "React Spring/GSAP overview",
+    "Reduce layout thrash (transform/opacity)",
+    "Accessible motion (prefers-reduced-motion)"
+]
+
+
+# ---------------------------------------
+# 1️⃣6️⃣ TESTING
+# ---------------------------------------
+"""
+Definition:
+Confidence via unit, integration, and e2e tests with TS.
+"""
+TOPICS = [
+    "Jest + React Testing Library (type-safe renders)",
+    "Mocking fetch/axios, MSW for API mocks",
+    "Vitest + RTL setup with TS",
+    "Playwright/Cypress e2e"
+]
+
+
+# ---------------------------------------
+# 1️⃣7️⃣ TYPESCRIPT + REACT DEEP DIVE
+# ---------------------------------------
+"""
+Definition:
+Advanced typing patterns for robust components and hooks.
+"""
+TOPICS = [
+    "Typing events (ChangeEvent, MouseEvent), refs (RefObject, forwardRef)",
+    "Generics in components & hooks",
+    "Discriminated unions for UI states",
+    "Polymorphic components (as=) with generic props"
+]
+
+
+# ---------------------------------------
+# 1️⃣8️⃣ API INTEGRATION LAYERS
+# ---------------------------------------
+"""
+Definition:
+Type-safe data access abstractions.
+"""
+TOPICS = [
+    "OpenAPI/Swagger → TS types (openapi-typescript)",
+    "tRPC basics (end-to-end typing)",
+    "GraphQL + URQL/Apollo (codegen, fragments)",
+    "Error boundaries around data layers"
+]
+
+
+# ---------------------------------------
+# 1️⃣9️⃣ NEXT.JS (FOUNDATIONS)
+# ---------------------------------------
+"""
+Definition:
+React framework for SSR/SSG, routing, and full-stack features.
+"""
+TOPICS = [
+    "App Router vs Pages, Server/Client Components",
+    "SSR/SSG/ISR, data fetching (fetch cache tags)",
+    "Route Handlers (API routes), Middleware",
+    "Image/Font Optimization"
+]
+
+
+# ---------------------------------------
+# 2️⃣0️⃣ AUTHENTICATION & SESSION
+# ---------------------------------------
+"""
+Definition:
+User identity flows in React apps.
+"""
+TOPICS = [
+    "OAuth/OIDC (Auth0, NextAuth)",
+    "JWT vs HttpOnly cookies, CSRF",
+    "Protected routes/guards",
+    "Role-based UI with TS types"
+]
+
+
+# ---------------------------------------
+# 2️⃣1️⃣ FILE UPLOADS & MEDIA
+# ---------------------------------------
+"""
+Definition:
+Handling large files and responsive media.
+"""
+TOPICS = [
+    "Drag-and-drop (react-dropzone)",
+    "Presigned URLs, resumable uploads",
+    "Responsive images/picture, lazy loading",
+    "Optimistic UI for uploads"
+]
+
+
+# ---------------------------------------
+# 2️⃣2️⃣ INTERNATIONALIZATION (i18n)
+# ---------------------------------------
+"""
+Definition:
+Localize content and formats for global users.
+"""
+TOPICS = [
+    "react-intl / i18next",
+    "Message extraction & translation files",
+    "Locale-aware dates/numbers",
+    "RTL layout handling"
+]
+
+
+# ---------------------------------------
+# 2️⃣3️⃣ REAL-TIME & STREAMING
+# ---------------------------------------
+"""
+Definition:
+Live updates and collaborative UX.
+"""
+TOPICS = [
+    "WebSockets, SSE, GraphQL subscriptions",
+    "React Query + WebSockets sync",
+    "Presence & optimistic concurrency",
+    "Backoff/retry strategies"
+]
+
+
+# ---------------------------------------
+# 2️⃣4️⃣ CODE QUALITY & DX
+# ---------------------------------------
+"""
+Definition:
+Keep the codebase healthy and dev-friendly.
+"""
+TOPICS = [
+    "Strict TS mode, noImplicitAny, exactOptionalPropertyTypes",
+    "ESLint rules for React/TS, import/order",
+    "Commit hooks (lint-staged, husky)",
+    "Storybook with typed stories/args"
+]
+
+
+# ---------------------------------------
+# 2️⃣5️⃣ ARCHITECTURE & FOLDER STRUCTURE
+# ---------------------------------------
+"""
+Definition:
+Scalable project organization for large teams.
+"""
+TOPICS = [
+    "Feature-sliced architecture, domain-driven folders",
+    "UI/Widgets/Features/Entities split",
+    "Module boundaries, re-exports (index.ts)",
+    "Env handling (Vite/Next) with typed process.env"
+]
+
+
+# ---------------------------------------
+# 2️⃣6️⃣ DATA GRID & VIRTUALIZATION
+# ---------------------------------------
+"""
+Definition:
+Efficient lists/tables for large datasets.
+"""
+TOPICS = [
+    "react-window / react-virtualized",
+    "Windowing + infinite scroll",
+    "Sticky headers, column resize",
+    "Row virtualization + selection"
+]
+
+
+# ---------------------------------------
+# 2️⃣7️⃣ ERROR LOGGING & OBSERVABILITY
+# ---------------------------------------
+"""
+Definition:
+Visibility into client behavior and failures.
+"""
+TOPICS = [
+    "Console/error tracking (Sentry, LogRocket)",
+    "Web vitals (LCP, CLS, FID), perf marks",
+    "Source maps, release versions",
+    "User session replay with PII guardrails"
+]
+
+
+# ---------------------------------------
+# 2️⃣8️⃣ SECURITY BASICS (FRONTEND)
+# ---------------------------------------
+"""
+Definition:
+Defend users and sessions in SPA/SSR apps.
+"""
+TOPICS = [
+    "XSS prevention, dangerouslySetInnerHTML cautions",
+    "CSP headers, iframe sandboxing",
+    "CSRF patterns (cookies vs tokens)",
+    "Dependency scanning & audit"
+]
+
+
+# ---------------------------------------
+# 2️⃣9️⃣ DEPLOYMENT & DELIVERY
+# ---------------------------------------
+"""
+Definition:
+Ship React builds reliably to users.
+"""
+TOPICS = [
+    "Static hosting (S3/CloudFront, Vercel/Netlify)",
+    "Chunk naming, long-term caching, invalidation",
+    "Source map uploads, error symbolication",
+    "CI pipelines for type-check, test, build"
+]
+
+
+# ---------------------------------------
+# 3️⃣0️⃣ MIGRATION & MAINTENANCE
+# ---------------------------------------
+"""
+Definition:
+Evolve codebases safely over time.
+"""
+TOPICS = [
+    "Gradual TS adoption (JSDoc → .ts/.tsx)",
+    "Dep bumps and codemods (React/TS/Router)",
+    "Deprecation flags, feature toggles",
+    "Refactor to Server Components where useful"
+]
+
+# ===============================
+# 🟩 NODE ECOSYSTEM (FULL-STACK BREADTH – OPTIONAL)
+# Node.js • Express.js
+# ===============================
+
+# ---------------------------------------
+# 1️⃣ NODE.JS RUNTIME BASICS
+# ---------------------------------------
+"""
+Definition:
+V8-powered JS runtime outside the browser with libuv for I/O.
+"""
+TOPICS = [
+    "Event loop phases (timers, I/O, check, close)",
+    "Call stack, task queue, microtasks (Promise jobs)",
+    "Single-threaded concurrency via async I/O"
+]
+
+
+# ---------------------------------------
+# 2️⃣ MODULE SYSTEMS & PACKAGERS
+# ---------------------------------------
+"""
+Definition:
+Ways to organize and load code and ship bundles.
+"""
+TOPICS = [
+    "CommonJS (require/module.exports) vs ESM (import/export)",
+    "package.json: type=module, exports, main",
+    "Bundlers: esbuild, Rollup, Webpack; ts-node/tsx for TS"
+]
+
+
+# ---------------------------------------
+# 3️⃣ PACKAGE MANAGERS & SCRIPTS
+# ---------------------------------------
+"""
+Definition:
+Dependency and lifecycle management.
+"""
+TOPICS = [
+    "npm/yarn/pnpm; lockfiles",
+    "npm scripts, cross-env",
+    "Semantic versioning, peer/dev/optional deps"
+]
+
+
+# ---------------------------------------
+# 4️⃣ TYPESCRIPT WITH NODE
+# ---------------------------------------
+"""
+Definition:
+Static typing for safer Node services.
+"""
+TOPICS = [
+    "tsconfig (module, target, paths, strict)",
+    "ts-node/tsx, swc registration",
+    "Types for Node/Express, ambient types"
+]
+
+
+# ---------------------------------------
+# 5️⃣ ENVIRONMENT & CONFIG
+# ---------------------------------------
+"""
+Definition:
+12-factor configuration and secrets handling.
+"""
+TOPICS = [
+    "dotenv / env-var / zod config validation",
+    "Config per env, feature flags",
+    "Secret stores (AWS SSM, GCP SM, Vault)"
+]
+
+
+# ---------------------------------------
+# 6️⃣ EXPRESS.JS CORE
+# ---------------------------------------
+"""
+Definition:
+Minimal HTTP framework with routing and middleware.
+"""
+TOPICS = [
+    "app.use middleware chain",
+    "Routers (modular endpoints)",
+    "req/res lifecycle, locals"
+]
+
+
+# ---------------------------------------
+# 7️⃣ ROUTING & CONTROLLERS
+# ---------------------------------------
+"""
+Definition:
+Organize REST endpoints by resource and verb.
+"""
+TOPICS = [
+    "Route params, queries, bodies",
+    "Versioning (/v1) and subrouters",
+    "Controller-service-repo layering"
+]
+
+
+# ---------------------------------------
+# 8️⃣ MIDDLEWARE PATTERNS
+# ---------------------------------------
+"""
+Definition:
+Cross-cutting concerns in the request pipeline.
+"""
+TOPICS = [
+    "helmet, cors, compression",
+    "morgan/pino-http logging",
+    "Custom async handlers (error-safe)"
+]
+
+
+# ---------------------------------------
+# 9️⃣ ERROR HANDLING & API ERRORS
+# ---------------------------------------
+"""
+Definition:
+Unified error shapes and global handlers.
+"""
+TOPICS = [
+    "Central error middleware",
+    "Problem+JSON / RFC7807 responses",
+    "Async errors (next(err)), unhandledRejection guards"
+]
+
+
+# ---------------------------------------
+# 🔟 INPUT VALIDATION & SANITIZATION
+# ---------------------------------------
+"""
+Definition:
+Guarantee request shape and safety.
+"""
+TOPICS = [
+    "Joi/Celebrate, Zod schemas",
+    "Express-validator",
+    "Sanitize/escape, rate/concurrency limits"
+]
+
+
+# ---------------------------------------
+# 1️⃣1️⃣ AUTHENTICATION & AUTHORIZATION
+# ---------------------------------------
+"""
+Definition:
+Identity and permission enforcement.
+"""
+TOPICS = [
+    "JWT (access/refresh), cookies vs headers",
+    "OAuth2/OIDC (passport.js, custom flows)",
+    "RBAC/ABAC, scopes/permissions"
+]
+
+
+# ---------------------------------------
+# 1️⃣2️⃣ SECURITY BASICS (OWASP)
+# ---------------------------------------
+"""
+Definition:
+Defend against common web vulnerabilities.
+"""
+TOPICS = [
+    "CSRF, XSS, SSRF protections",
+    "Parameterized queries, ORM injection guards",
+    "CSP, HSTS, secure cookies"
+]
+
+
+# ---------------------------------------
+# 1️⃣3️⃣ DATABASES & ORMs/ODMs
+# ---------------------------------------
+"""
+Definition:
+Data access patterns from Node services.
+"""
+TOPICS = [
+    "PostgreSQL/MySQL with Knex/Prisma/TypeORM",
+    "MongoDB with Mongoose, validation hooks",
+    "Transactions, migrations, connection pools"
+]
+
+
+# ---------------------------------------
+# 1️⃣4️⃣ CACHING & RATE LIMITING
+# ---------------------------------------
+"""
+Definition:
+Improve latency and protect resources.
+"""
+TOPICS = [
+    "Redis (ioredis) for cache/store/locks",
+    "HTTP caching: ETag/Cache-Control",
+    "rate-limiter-flexible, sliding window"
+]
+
+
+# ---------------------------------------
+# 1️⃣5️⃣ QUEUES & BACKGROUND JOBS
+# ---------------------------------------
+"""
+Definition:
+Async work outside request path.
+"""
+TOPICS = [
+    "BullMQ/bee-queue + Redis",
+    "Retry/backoff, dead-letter queues",
+    "Scheduled jobs (node-cron, Agenda)"
+]
+
+
+# ---------------------------------------
+# 1️⃣6️⃣ FILE UPLOADS & OBJECT STORAGE
+# ---------------------------------------
+"""
+Definition:
+Handle multipart and large media safely.
+"""
+TOPICS = [
+    "multer/busboy, limits & validation",
+    "Presigned URLs (S3/GCS), streaming to cloud",
+    "Virus scan hooks, image processing pipelines"
+]
+
+
+# ---------------------------------------
+# 1️⃣7️⃣ STREAMS & BACKPRESSURE
+# ---------------------------------------
+"""
+Definition:
+Efficient data flow for large payloads.
+"""
+TOPICS = [
+    "Readable/Writable/Transform streams",
+    "pipe/pipeline, backpressure control",
+    "CSV/JSONL streaming, NDJSON APIs"
+]
+
+
+# ---------------------------------------
+# 1️⃣8️⃣ REAL-TIME COMMUNICATION
+# ---------------------------------------
+"""
+Definition:
+Push updates with persistent connections.
+"""
+TOPICS = [
+    "Socket.IO, ws (WebSocket)",
+    "Rooms/namespaces, presence, rate control",
+    "SSE for one-way streams"
+]
+
+
+# ---------------------------------------
+# 1️⃣9️⃣ LOGGING & OBSERVABILITY
+# ---------------------------------------
+"""
+Definition:
+Operational visibility for Node services.
+"""
+TOPICS = [
+    "pino/winston structured logs, request IDs",
+    "Metrics (prom-client), health/readiness probes",
+    "Tracing (OpenTelemetry SDK + exporters)"
+]
+
+
+# ---------------------------------------
+# 2️⃣0️⃣ PERFORMANCE & SCALING
+# ---------------------------------------
+"""
+Definition:
+Improve throughput and tail latency.
+"""
+TOPICS = [
+    "Clustering (node:cluster) vs process managers (PM2)",
+    "worker_threads vs child_process",
+    "Hot paths, profiling (clinic.js, 0x), flamegraphs"
+]
+
+
+# ---------------------------------------
+# 2️⃣1️⃣ API DESIGN (REST & GRAPHQL)
+# ---------------------------------------
+"""
+Definition:
+Predictable contracts and flexible querying.
+"""
+TOPICS = [
+    "REST: nouns, idempotency, pagination (cursor/offset)",
+    "GraphQL (apollo-server-express), DataLoader for N+1",
+    "OpenAPI/Swagger docs, Postman collections"
+]
+
+
+# ---------------------------------------
+# 2️⃣2️⃣ TESTING STRATEGY
+# ---------------------------------------
+"""
+Definition:
+Confidence via unit → integration → e2e layers.
+"""
+TOPICS = [
+    "Jest/Vitest + supertest for HTTP",
+    "Testcontainers for real DBs",
+    "Contract tests, schema snapshots, fixtures"
+]
+
+
+# ---------------------------------------
+# 2️⃣3️⃣ FOLDER STRUCTURE & ARCHITECTURE
+# ---------------------------------------
+"""
+Definition:
+Maintainable layering for growing services.
+"""
+TOPICS = [
+    "src/{config, routes, controllers, services, repos, models, middlewares}",
+    "Dependency injection (tsyringe/awilix), ports/adapters",
+    "Domain-driven modules, shared libs"
+]
+
+
+# ---------------------------------------
+# 2️⃣4️⃣ BUILD, CI/CD & RELEASE
+# ---------------------------------------
+"""
+Definition:
+Ship reliably with automation and quality gates.
+"""
+TOPICS = [
+    "ESLint/Prettier/type-check gates",
+    "Docker images (multi-stage, distroless), SBOM",
+    "Blue/green & canary deploys, migrations on deploy"
+]
+
+
+# ---------------------------------------
+# 2️⃣5️⃣ DEPLOYMENT TARGETS
+# ---------------------------------------
+"""
+Definition:
+Run Node apps on various platforms.
+"""
+TOPICS = [
+    "VMs/containers (systemd, PM2), Nginx/ALB reverse proxy",
+    "Serverless (AWS Lambda + API GW, Vercel/Netlify Functions)",
+    "Kubernetes (Ingress, HPA, ConfigMaps/Secrets)"
+]
+
+
+# ---------------------------------------
+# 2️⃣6️⃣ SERVER-SIDE RENDERING & TEMPLATING (OPTIONAL)
+# ---------------------------------------
+"""
+Definition:
+Generate HTML on the server when SPA isn’t ideal.
+"""
+TOPICS = [
+    "EJS/Handlebars/Pug with Express",
+    "Next.js for SSR/SSG with Node backend APIs",
+    "Caching pages, edge rendering"
+]
+
+
+# ---------------------------------------
+# 2️⃣7️⃣ INTERNATIONALIZATION & TIME
+# ---------------------------------------
+"""
+Definition:
+Global-ready services and correctness in timezones.
+"""
+TOPICS = [
+    "i18n message catalogs, locale negotiation",
+    "Temporal API/dayjs/luxon over Date pitfalls",
+    "TZ handling, DST-safe scheduling"
+]
+
+
+# ---------------------------------------
+# 2️⃣8️⃣ RESILIENCE & POLICIES
+# ---------------------------------------
+"""
+Definition:
+Prevent cascading failures and ensure graceful degradation.
+"""
+TOPICS = [
+    "p-limit, bottleneck for concurrency caps",
+    "Circuit breakers (opossum), timeouts, retries with jitter",
+    "Bulkheads, fallback responses"
+]
+
+
+# ---------------------------------------
+# 2️⃣9️⃣ COMPLIANCE & PRIVACY
+# ---------------------------------------
+"""
+Definition:
+Data handling obligations in production systems.
+"""
+TOPICS = [
+    "PII/PHI handling, data minimization",
+    "Audit logs, access reviews",
+    "GDPR/CCPA basics, right to erasure"
+]
+
+
+# ---------------------------------------
+# 3️⃣0️⃣ CHECKLISTS & TEMPLATES
+# ---------------------------------------
+"""
+Definition:
+Reusable blueprints to bootstrap new services fast.
+"""
+TOPICS = [
+    "Express starter: security + logging + validation + errors",
+    "Prisma/Mongoose data module with migration scripts",
+    "OpenAPI spec + CI pipeline + Dockerfile + Helm chart"
+]
